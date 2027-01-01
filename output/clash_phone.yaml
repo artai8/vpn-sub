@@ -7,9 +7,9 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: vpn-sub-checker-v3
-generated-at: '2027-01-01T17:43:52.928552+00:00'
+generated-at: '2027-01-01T23:57:42.968016+00:00'
 proxies:
-- name: '[OpenRay] 🌐XX-195'
+- name: '[OpenRay] 🌐XX-189'
   type: vless
   server: edge.bookmai.com
   port: 443
@@ -50,7 +50,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: '[OpenRay] 🇬🇧GB-344'
+- name: '[OpenRay] 🇬🇧GB-342'
   type: vless
   server: 104.164.82.74
   port: 443
@@ -62,19 +62,7 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   flow: xtls-rprx-vision
-- name: 🌐سرور-3
-  type: vless
-  server: 9.247.23.209
-  port: 443
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  udp: true
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  flow: xtls-rprx-vision
-- name: 🌐سرور-4
+- name: 🌐سرور-5
   type: vless
   server: 163.245.42.56
   port: 443
@@ -86,22 +74,19 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-47'
-  type: vmess
-  server: 172.67.190.164
+- name: 🌐سرور-6
+  type: vless
+  server: 9.247.23.209
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   udp: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
   tls: true
-  servername: guanwang.awsno.com
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: '[OpenRay] 🌐XX-405'
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-390'
   type: vmess
   server: 188.114.99.137
   port: 443
@@ -116,74 +101,22 @@ proxies:
     path: /hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
     headers:
       Host: guanwang.awsno.com
-- name: '[OpenRay] 🌐XX-1839'
-  type: vless
-  server: fuji.etherhub.cc
+- name: 美国5|@ripaojiedian
+  type: vmess
+  server: 172.67.190.164
   port: 443
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
   udp: true
-  servername: fuji.etherhub.cc
-  client-fingerprint: firefox
   tls: true
-  reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: bd6f67b6b2152b45
-  flow: xtls-rprx-vision
-  network: raw
-- name: '[OpenRay] 🌐XX-2228'
-  type: vless
-  server: fuji.etherhub.cc
-  port: 443
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-  udp: true
-  servername: fuji.etherhub.cc
-  client-fingerprint: qq
-  tls: true
-  reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: bd6f67b6b2152b45
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-852'
-  type: vless
-  server: ercefigyhlynzpzaax.ffssslsonline.buzz
-  port: 443
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  udp: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-  tls: true
-  reality-opts:
-    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
-    short-id: 586d97f1697041
-  flow: xtls-rprx-vision
-- name: 🇸🇬 新加坡 | SGP 2
-  server: sg-sg-003.superfast-vpn.com
-  port: 443
-  type: vless
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  servername: www.googletagmanager.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: '[OpenRay] 🌐XX-531'
-  type: vless
-  server: bd5ba9t.nl7.fenwould.pics
-  port: 443
-  uuid: 9b3c2648-fc92-4f29-bfbd-c1e34bbfb744
-  udp: true
-  servername: bd5ba9t.nl7.fenwould.pics
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc
-    short-id: 8ba45f443b3b7fb9
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-444'
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '[OpenRay] 🌐XX-426'
   type: vless
   server: 3635cct.nl20.h1clayd.shop
   port: 443
@@ -196,97 +129,72 @@ proxies:
     public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
     short-id: ba451acdec853fb8
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-313'
+- name: '[OpenRay] 🌐XX-1242'
   type: vless
-  server: 5da348t.fi21.h1clayd.shop
+  server: leviko-nl1622.shopingggg.ir
   port: 443
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
   udp: true
-  servername: 5da348t.fi21.h1clayd.shop
+  servername: www.asus.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA
-    short-id: 25df9556b53873fd
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: b79e34c67850ba15
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-2070'
+- name: '[OpenRay] 🌐XX-486'
   type: vless
-  server: cdn-84.antiviruses.cc
-  port: 443
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-  udp: true
-  servername: cdn-84.antiviruses.cc
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
-    short-id: 59ed248434b1c168
-  flow: xtls-rprx-vision
-- name: 🇵🇱 Poland, Warsaw | [BL]
-  type: vless
-  server: plcdn-a1.msemse.ru
+  server: bl3-mwscloud.msemse.ru
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-615'
-  type: vless
-  server: starling.antiviruses.cc
-  port: 443
-  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-  udp: true
-  servername: starling.antiviruses.cc
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
-    short-id: 5483a67ef2a63f1a
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1852'
-  type: vless
-  server: fi-hs-002.superfast-vpn.com
-  port: 443
-  uuid: f3140068-90eb-429e-ad22-86844c02c149
-  udp: true
-  servername: www.googletagmanager.com
+  servername: bl3-mwscloud.msemse.ru
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: kM30Ll52VB0UECmMPVeh7M6TztabnVmCG9TAUrWE40U
-    short-id: '74105510'
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
   flow: xtls-rprx-vision
-- name: 🌐سرور
+- name: '[OpenRay] 🌐XX-166'
   type: vless
   server: plcdn-a2.msemse.ru
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
   servername: usher.ttvnw.net
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   tls: true
   reality-opts:
     public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
     short-id: db6c5ea1b87e1f59
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1304'
+- name: '[OpenRay] 🌐XX-168'
   type: vless
-  server: 3642abt.pl4.fernpath.top
+  server: plcdn-a1.msemse.ru
   port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
-  servername: 3642abt.pl4.fernpath.top
-  client-fingerprint: chrome
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: random
   tls: true
   reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-    short-id: 1fd40b10222db7e5
-- name: '[OpenRay] 🌐XX-304'
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-1410'
+  type: vless
+  server: c739cet.pl6.hopnode.icu
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: random
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-293'
   type: vless
   server: bcfac2g.pl4.fernpath.top
   port: 443
@@ -301,59 +209,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: a3bc68a87656
-- name: '[OpenRay] 🌐XX-2186'
-  type: vless
-  server: ad3b88t.se5.h1clayd.shop
-  port: 443
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  udp: true
-  servername: ad3b88t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-88'
-  type: vless
-  server: clash.zehh.de5.net
-  port: 443
-  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
-  udp: true
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
-    short-id: c5265be9bcd5c30c
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1586'
-  type: vless
-  server: 9a7c6ct.msk5.hopnode.icu
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ios
-  tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-769'
-  type: vless
-  server: 6eceedt.tr2.safetunn.shop
-  port: 443
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  udp: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-538'
+- name: '[OpenRay] 🌐XX-516'
   type: vless
   server: dc56f0g.pl6.hopnode.icu
   port: 443
@@ -368,33 +224,227 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: f285e2f0f29d
-- name: '[OpenRay] 🌐XX-1289'
+- name: '[OpenRay] 🌐XX-1782'
   type: vless
-  server: leviko-nl1622.shopingggg.ir
+  server: fuji.etherhub.cc
   port: 443
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   udp: true
-  servername: www.asus.com
+  servername: fuji.etherhub.cc
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
+  flow: xtls-rprx-vision
+  network: raw
+- name: '[OpenRay] 🌐XX-1258'
+  type: vless
+  server: 3642abt.pl4.fernpath.top
+  port: 443
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  udp: true
+  servername: 3642abt.pl4.fernpath.top
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
-    short-id: b79e34c67850ba15
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1609'
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+- name: '[OpenRay] 🌐XX-2159'
   type: vless
-  server: webdisk.jaggyslawa.org
+  server: fuji.etherhub.cc
   port: 443
-  uuid: 73cb2a0d-e2a9-4e61-a343-f2845e8c272e
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   udp: true
-  servername: www.tradingview.com
+  servername: fuji.etherhub.cc
+  client-fingerprint: qq
+  tls: true
+  reality-opts:
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-2120'
+  type: vless
+  server: ad3b88t.se5.h1clayd.shop
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-461'
+  type: vless
+  server: russia-tcp.h1.vpnprime.ru
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  servername: 90ac46t.msk1.safetunn.shop
   client-fingerprint: edge
   tls: true
   reality-opts:
-    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
-    short-id: 611ceeb0ae78
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+- name: '[OpenRay] 🌐XX-2004'
+  type: vless
+  server: cdn-84.antiviruses.cc
+  port: 443
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+  udp: true
+  servername: cdn-84.antiviruses.cc
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: gTA-nG-APnxj6Eby-ynDRnJCppV0Ga6twDxUqbXg1yg
+    short-id: 59ed248434b1c168
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-58'
+- name: '[OpenRay] 🌐XX-303'
+  type: vless
+  server: 5da348t.fi21.h1clayd.shop
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: 5da348t.fi21.h1clayd.shop
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: YTIQithMLctGvyJ_jWKFwogPPLql_i0Sp9eD5-wlRnA
+    short-id: 25df9556b53873fd
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-1531'
+  type: vless
+  server: 9a7c6ct.msk5.hopnode.icu
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: ios
+  tls: true
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-83'
+  type: vless
+  server: clash.zehh.de5.net
+  port: 443
+  uuid: 753c69a3-c2c5-42fc-b212-d65be44eff11
+  udp: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0
+    short-id: c5265be9bcd5c30c
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-508'
+  type: vless
+  server: bd5ba9t.nl7.fenwould.pics
+  port: 443
+  uuid: 9b3c2648-fc92-4f29-bfbd-c1e34bbfb744
+  udp: true
+  servername: bd5ba9t.nl7.fenwould.pics
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 1MaVTrmBYQN8aejEdIL-bbvzId9MVtk6elBuC0pU7Cc
+    short-id: 8ba45f443b3b7fb9
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-55'
+  type: vless
+  server: swi-mws.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: swi-mws.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
+    short-id: eb13cdb2a5bce514
+  flow: xtls-rprx-vision
+- name: 🌐سرور
+  type: vless
+  server: bl2-mwscloud.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: bl2-mwscloud.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
+    short-id: 165392389d994467
+  flow: xtls-rprx-vision
+- name: 🌐سرور-2
+  type: vless
+  server: fi-outgress.cdn.msemse.ru
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-737'
+  type: vless
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-817'
+  type: vless
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
+  port: 443
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  udp: true
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+  tls: true
+  reality-opts:
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-296'
+  type: vless
+  server: webdisk.jaggyslawa.org
+  port: 443
+  uuid: b62e3646-b84d-443c-9c94-718b646502e0
+  udp: true
+  servername: www.foxsports.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: dda5f542d835
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-880'
+  type: vless
+  server: webdisk.jaggyslawa.org
+  port: 443
+  uuid: 88742d38-3f5c-4b9c-b256-7df5db8257ec
+  udp: true
+  servername: www.mozilla.org
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: 8f79726c5002
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-54'
   type: vless
   server: webdisk.jaggyslawa.org
   port: 443
@@ -408,33 +458,7 @@ proxies:
     short-id: dda5f542d835
   flow: xtls-rprx-vision
   network: raw
-- name: '[OpenRay] 🌐XX-914'
-  type: vless
-  server: webdisk.jaggyslawa.org
-  port: 443
-  uuid: 88742d38-3f5c-4b9c-b256-7df5db8257ec
-  udp: true
-  servername: www.mozilla.org
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
-    short-id: 8f79726c5002
-  flow: xtls-rprx-vision
-- name: '@Archive_android'
-  type: vless
-  server: webdisk.jaggyslawa.org
-  port: 443
-  uuid: b62e3646-b84d-443c-9c94-718b646502e0
-  udp: true
-  servername: www.foxsports.com
-  client-fingerprint: edge
-  tls: true
-  reality-opts:
-    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
-    short-id: dda5f542d835
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-686'
+- name: '[OpenRay] 🌐XX-659'
   type: vless
   server: webdisk.jaggyslawa.org
   port: 443
@@ -447,33 +471,32 @@ proxies:
     public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
     short-id: baf023e1026a
   flow: xtls-rprx-vision
-- name: 🌐سرور-2
+- name: '[OpenRay] 🌐XX-1554'
   type: vless
-  server: swi-mws.msemse.ru
+  server: webdisk.jaggyslawa.org
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: 73cb2a0d-e2a9-4e61-a343-f2845e8c272e
   udp: true
-  servername: swi-mws.msemse.ru
+  servername: www.tradingview.com
+  client-fingerprint: edge
+  tls: true
+  reality-opts:
+    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
+    short-id: 611ceeb0ae78
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-576'
+  type: vless
+  server: binder.kedrnet-02.ru
+  port: 443
+  uuid: ddf5c7b1-5730-4f9c-996b-e63fcf0a6276
+  udp: true
+  servername: binder.kedrnet-02.ru
   client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
-    short-id: eb13cdb2a5bce514
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1461'
-  type: vless
-  server: c739cet.pl6.hopnode.icu
-  port: 443
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  udp: true
-  servername: c739cet.pl6.hopnode.icu
-  client-fingerprint: random
-  tls: true
-  reality-opts:
-    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
-    short-id: 4fe1be6dc5eb3a59
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1190'
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+    short-id: d472c32579e666bd
+- name: '[OpenRay] 🌐XX-1143'
   type: vless
   server: da1c91t.es2.hopnode.icu
   port: 443
@@ -486,20 +509,19 @@ proxies:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
     short-id: 495b02e4ce9bacd3
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-314'
+- name: '[OpenRay] 🌐XX-2032'
   type: vless
-  server: bl2-mwscloud.msemse.ru
+  server: compass.kedrnet-01.ru
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: ef0f300c-ea10-42e7-9930-ffecfac0e29c
   udp: true
-  servername: bl2-mwscloud.msemse.ru
-  client-fingerprint: chrome
+  servername: compass.kedrnet-01.ru
+  client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
-    short-id: 165392389d994467
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-977'
+    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
+    short-id: 6b9382aaa187f69a
+- name: '[OpenRay] 🌐XX-940'
   type: vless
   server: ec5a2bg.es2.hopnode.icu
   port: 443
@@ -513,74 +535,57 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: fbff9296e4c2
-- name: '[OpenRay] 🌐XX-508'
+- name: '[OpenRay] 🌐XX-1116'
   type: vless
-  server: bl3-mwscloud.msemse.ru
+  server: aws21-d83b.ir-learn.com
   port: 443
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
   udp: true
-  servername: bl3-mwscloud.msemse.ru
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
-    short-id: bf1e9d96359b4450
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1919'
-  type: vless
-  server: aws27-a0b2.ir-learn.com
-  port: 443
-  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
-  udp: true
-  servername: aws27-a0b2.ir-learn.com
+  servername: aws21-d83b.ir-learn.com
   client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+- name: '[OpenRay] 🌐XX-783'
+  type: vless
+  server: aws26-31bb.ir-learn.com
+  port: 443
+  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
+  udp: true
+  servername: aws26-31bb.ir-learn.com
+  client-fingerprint: chrome
+  tls: true
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
+- name: '[OpenRay] 🌐XX-1438'
+  type: vless
+  server: aws25-1c33.ir-learn.com
+  port: 443
+  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
+  udp: true
+  servername: aws25-1c33.ir-learn.com
+  client-fingerprint: chrome
+  tls: true
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
 - name: 🇺🇸 United States | 🌐 | [BL]
   type: vless
-  server: piracy-android.video-streams.org
+  server: guessable-turnpikes.cdn-content.com
   port: 443
-  uuid: 5334ebd8-9419-4847-9fc0-72ccf271a62e
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   udp: true
-  servername: piracy-android.video-streams.org
+  servername: guessable-turnpikes.cdn-content.com
   client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: piracy-android.video-streams.org
+      Host: guessable-turnpikes.cdn-content.com
 - name: 🇺🇸 United States | 🌐 | [BL]-2
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 4ea9c6dd-4d73-49f2-82ce-b80b1b5dd646
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-3
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 3c8a0eb8-37a3-4e69-8c5b-7ef465095710
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-4
   type: vless
   server: joyfuller-altruists.quick-cdn.net
   port: 443
@@ -594,763 +599,7 @@ proxies:
     path: /ws
     headers:
       Host: joyfuller-altruists.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-5
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: bc97af40-e59a-4d96-b0a3-349c35e45b48
-  udp: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-6
-  type: vless
-  server: anecdotal-part.video-streams.org
-  port: 443
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
-  udp: true
-  servername: anecdotal-part.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: anecdotal-part.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-7
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 566e98ad-4a56-4c1d-9dbc-83987079731b
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 United States | 🌐 | [BL]-8
-  type: vless
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: d8bd58b6-1e00-458a-bcc9-bf598ccc00f0
-  udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-9
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: 59eb24db-e2ed-480d-8d3b-59df746984f6
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-10
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: a97b4f58-0d47-416f-9ecd-dfdf20f31bf7
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-11
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: ba479063-7734-48fa-aa0a-1e3a622bbe9b
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-12
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: c2917886-1bf3-4588-913f-8909a4b40792
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-13
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 7443ec9d-4ded-409b-ac14-a20328502c13
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-14
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: f2a7b23e-6ec3-432b-8381-5219d80f606f
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: ios
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-15
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 71ee5343-b431-44be-bed7-22b9b9f7253c
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 United States | 🌐 | [BL]-16
-  type: vless
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 91c35e01-00bf-41f5-94e4-71539222d255
-  udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-17
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: e43b6051-ee86-43c0-a073-3601f8d3e248
-  udp: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-18
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: d1ae5c78-3b70-40e6-899d-9f3650208368
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-19
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 916e4382-273b-4935-b0bc-ca7cc8eabea7
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-20
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 1220c563-30a8-46bd-9264-052d7ba92e7d
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: '[OpenRay] 🌐XX-818'
-  type: vless
-  server: aws26-31bb.ir-learn.com
-  port: 443
-  uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
-  udp: true
-  servername: aws26-31bb.ir-learn.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
-- name: 🇺🇸 United States | 🌐 | [BL]-21
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 5fccaf5f-6cc7-46a1-8a41-03c0a4231e6c
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-22
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: e836302b-2ab2-4286-b584-c1dcf2c2e6a0
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-- name: '[OpenRay] 🌐XX-1489'
-  type: vless
-  server: aws25-1c33.ir-learn.com
-  port: 443
-  uuid: a3a26b69-84b3-4355-af99-64962794f5e3
-  udp: true
-  servername: aws25-1c33.ir-learn.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=k8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s
-- name: 🇺🇸 United States | 🌐 | [BL]-23
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 5db320bf-0092-4871-9062-83f5cd00cbe4
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-24
-  type: vless
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 2957d7ed-4697-4dda-8939-0caf7a0e93af
-  udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-25
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-26
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: 73dbe1e5-35fd-4189-836a-dd8c453752db
-  udp: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-27
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 440fe024-dd04-4581-9657-4a49afa65b81
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-28
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 757a366b-f9fa-4372-814c-279cbef6bf22
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-29
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: bad0e4b1-d24c-4f5c-91e1-d30d6e252225
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-30
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: e262a993-a3be-4f36-95ba-81dc1e32d78c
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-31
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: e12bb1dc-d315-47e3-9184-cb655afe6421
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-32
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 1d6659c2-65d4-4e8c-8632-59c6ed5d0e1d
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-33
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: 5334ebd8-9419-4847-9fc0-72ccf271a62e
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-34
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: fa2ced7f-ab56-4c6a-aa6c-d0a5aa1989f9
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-35
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 0f0e6a6c-f448-4931-b5a3-0fcdcd6dacec
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-36
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: 01520a52-6d92-4683-b525-00d5df476dce
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-37
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 172db2f1-9180-4e5b-b1f5-0dfd0a05d496
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-38
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 67f01888-2fe6-42c0-8b61-83beda540301
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-39
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: f1646667-a135-4246-9a9a-de0c53b0dc8d
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: '[OpenRay] 🌐XX-1160'
-  type: vless
-  server: aws21-d83b.ir-learn.com
-  port: 443
-  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
-  udp: true
-  servername: aws21-d83b.ir-learn.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
-- name: 🇺🇸 United States | 🌐 | [BL]-40
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-41
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: a7e36fd2-f69b-476f-b24e-6e9dd8dd1da4
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-42
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: fdae7604-aff3-4a50-8cd9-482508cea0ca
-  udp: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-43
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: e12bb1dc-d315-47e3-9184-cb655afe6421
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-44
-  type: vless
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 18b91bec-1abf-45c0-bd06-f2c6ed22a125
-  udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-45
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: b9f1fce4-3d74-4933-ab81-f8073224a016
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-46
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-47
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 5db320bf-0092-4871-9062-83f5cd00cbe4
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-48
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 6e03b469-ef2b-4679-9ded-af8800c3898e
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-49
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: 6629cf05-0fa0-480f-89b1-706f0a89f0d7
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-50
-  type: vless
-  server: ghosts-spasm.quick-cdn.net
-  port: 443
-  uuid: 5d76bd7c-d538-432f-a7d8-9be364427a19
-  udp: true
-  servername: ghosts-spasm.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-51
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 566e98ad-4a56-4c1d-9dbc-83987079731b
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-52
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: 93394fb6-1fde-414c-ae34-254985a79ae5
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇺🇸 United States | 🌐 | [BL]-53
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: fadcfc37-376a-42e6-a5cd-cb65988663d3
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-54
-  type: vless
-  server: piracy-android.video-streams.org
-  port: 443
-  uuid: 66af2078-d185-4cfe-8fc2-028ec115cf66
-  udp: true
-  servername: piracy-android.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-55
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 694af80a-2b0c-4d78-93e3-75db887be626
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-56
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: 30141b47-419a-4338-9fae-4b10ec6bc24e
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-57
+- name: 🇺🇸 United States | 🌐 | [BL]-3
   type: vless
   server: imaginary-warren.video-streams.org
   port: 443
@@ -1364,11 +613,11 @@ proxies:
     path: /ws
     headers:
       Host: imaginary-warren.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-58
+- name: 🇺🇸 United States | 🌐 | [BL]-4
   type: vless
   server: piracy-android.video-streams.org
   port: 443
-  uuid: 909259b0-0a30-4ef5-bfd8-5ffe5d99cb56
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   udp: true
   servername: piracy-android.video-streams.org
   client-fingerprint: chrome
@@ -1378,91 +627,21 @@ proxies:
     path: /ws
     headers:
       Host: piracy-android.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-59
+- name: 🇺🇸 United States | 🌐 | [BL]-5
   type: vless
-  server: bounded-crammed.video-streams.org
+  server: adheres-scruple.quick-cdn.net
   port: 443
-  uuid: 8bc4baa4-76a1-42ff-be77-06d8749a467a
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   udp: true
-  servername: bounded-crammed.video-streams.org
+  servername: adheres-scruple.quick-cdn.net
   client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-60
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: 977a195d-42cd-4ebe-be36-19eb15ce79fb
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-61
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: 68013563-ae18-40bc-9d6b-d9ef0fd5929a
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-62
-  type: vless
-  server: guessable-turnpikes.cdn-content.com
-  port: 443
-  uuid: ba194666-1efe-4cbb-ac8f-b5dc37d95bcb
-  udp: true
-  servername: guessable-turnpikes.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-63
-  type: vless
-  server: bounded-crammed.video-streams.org
-  port: 443
-  uuid: 5db320bf-0092-4871-9062-83f5cd00cbe4
-  udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-64
-  type: vless
-  server: grimness-backlogs.cdn-content.com
-  port: 443
-  uuid: 7ca746f8-4b6d-48f6-a344-aff7bf836388
-  udp: true
-  servername: grimness-backlogs.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: grimness-backlogs.cdn-content.com
-- name: 🇺🇸 United States | 🌐 | [BL]-65
+      Host: adheres-scruple.quick-cdn.net
+- name: 🇺🇸 United States | 🌐 | [BL]-6
   type: vless
   server: barbered-mattocks.video-streams.org
   port: 443
@@ -1476,86 +655,32 @@ proxies:
     path: /ws
     headers:
       Host: barbered-mattocks.video-streams.org
-- name: 🇺🇸 United States | 🌐 | [BL]-66
+- name: 🇺🇸 United States | 🌐 | [BL]-7
   type: vless
-  server: ghosts-spasm.quick-cdn.net
+  server: anecdotal-part.video-streams.org
   port: 443
-  uuid: 35c9c797-cc6c-42b0-8120-4d29999c51d0
+  uuid: 90e2a611-00c9-48b5-b101-7e0fc7a77438
   udp: true
-  servername: ghosts-spasm.quick-cdn.net
+  servername: anecdotal-part.video-streams.org
   client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
     path: /ws
     headers:
-      Host: ghosts-spasm.quick-cdn.net
-- name: 🇺🇸 United States | 🌐 | [BL]-67
+      Host: anecdotal-part.video-streams.org
+- name: '[OpenRay] 🌐XX-494'
   type: vless
-  server: bounded-crammed.video-streams.org
+  server: aws23-5f99.ir-learn.com
   port: 443
-  uuid: b973d146-31db-4ec4-8d62-c034598d4d79
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
-  servername: bounded-crammed.video-streams.org
-  client-fingerprint: chrome
+  servername: aws23-5f99.ir-learn.com
   tls: true
   network: ws
   ws-opts:
-    path: /ws
-    headers:
-      Host: bounded-crammed.video-streams.org
-- name: 🌐 Anycast-IP | 🇨🇦 | [BL]
-  type: vmess
-  server: authority-thirty-follow-been.trycloudflare.com
-  port: 443
-  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: authority-thirty-follow-been.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
-    headers:
-      Host: authority-thirty-follow-been.trycloudflare.com
-- name: '[OpenRay] 🌐XX-414'
-  type: trojan
-  server: proxy.csctvawtfagent.com
-  port: 443
-  password: SvCfTrojanbcdd0a945ddc
-  udp: true
-  sni: proxy.csctvawtfagent.com
-  network: ws
-  ws-opts:
-    path: /trojan-cf
-    headers:
-      Host: proxy.csctvawtfagent.com
-- name: 🇺🇸 United States | 🌐 | [BL]-68
-  type: vless
-  server: minimize-evenness.cdn-content.com
-  port: 443
-  uuid: d78a47b6-dbd2-4ed1-8749-17a22dbe8c3e
-  udp: true
-  servername: minimize-evenness.cdn-content.com
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: minimize-evenness.cdn-content.com
-- name: '[OpenRay] 🌐XX-1280'
-  type: trojan
-  server: lv.bloody-vpn.fun
-  port: 443
-  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
-  udp: true
-  sni: lv.bloody-vpn.fun
-  network: grpc
-  grpc-opts:
-    grpc-service-name: reserve
-- name: '[OpenRay] 🌐XX-2098'
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+- name: '[OpenRay] 🌐XX-2031'
   type: vless
   server: aws22-55f9.ir-learn.com
   port: 443
@@ -1567,7 +692,19 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
-- name: '[OpenRay] 🌐XX-299'
+- name: '[OpenRay] 🌐XX-1860'
+  type: vless
+  server: aws27-a0b2.ir-learn.com
+  port: 443
+  uuid: 535dc4e2-6a46-423e-9dd8-256fbd31d1c6
+  udp: true
+  servername: aws27-a0b2.ir-learn.com
+  client-fingerprint: chrome
+  tls: true
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=qy790m4udxr3zizd2jr4b3wit3n2cvwa7oqpyvn4a43sojmxeggxy1s1m0x1si60
+- name: '[OpenRay] 🌐XX-288'
   type: vless
   server: aws28-0cb6.ir-learn.com
   port: 443
@@ -1579,7 +716,17 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-- name: '[OpenRay] 🌐XX-1814'
+- name: '[OpenRay] 🌐XX-1233'
+  type: trojan
+  server: lv.bloody-vpn.fun
+  port: 443
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  udp: true
+  sni: lv.bloody-vpn.fun
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
+- name: '[OpenRay] 🌐XX-1755'
   type: vless
   server: lv.bloody-vpn.fun
   port: 443
@@ -1590,7 +737,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vpn
-- name: '[OpenRay] 🌐XX-828'
+- name: '[OpenRay] 🌐XX-793'
   type: vless
   server: aws20-a6b4.ir-learn.com
   port: 443
@@ -1603,21 +750,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: aws20-a6b4.ir-learn.com
-- name: 🇺🇸 United States | 🌐 | [BL]-69
-  type: vless
-  server: adheres-scruple.quick-cdn.net
-  port: 443
-  uuid: d78a47b6-dbd2-4ed1-8749-17a22dbe8c3e
-  udp: true
-  servername: adheres-scruple.quick-cdn.net
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: adheres-scruple.quick-cdn.net
-- name: '[OpenRay] 🌐XX-747'
+- name: '[OpenRay] 🌐XX-715'
   type: vless
   server: leviko-de2771.shopingggg.ir
   port: 443
@@ -1629,21 +762,33 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
-- name: '[OpenRay] 🌐XX-1140'
+- name: '[OpenRay] 🌐XX-512'
   type: vless
-  server: cdn.dobrotogether.fun
+  server: cdn.id.supercell.com
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
   udp: true
-  servername: cdn.dobrotogether.fun
-  client-fingerprint: chrome
+  servername: dm7i0711dbuto.cloudfront.net
+  client-fingerprint: hellochrome_120
   tls: true
   network: ws
   ws-opts:
-    path: /session-ws
+    path: /f245f1863fca206ceacb5895?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: cdn.dobrotogether.fun
-- name: '[OpenRay] 🌐XX-2052'
+      Host: dm7i0711dbuto.cloudfront.net
+- name: '[OpenRay] 🌐XX-398'
+  type: trojan
+  server: proxy.csctvawtfagent.com
+  port: 443
+  password: SvCfTrojanbcdd0a945ddc
+  udp: true
+  sni: proxy.csctvawtfagent.com
+  network: ws
+  ws-opts:
+    path: /trojan-cf
+    headers:
+      Host: proxy.csctvawtfagent.com
+- name: '[OpenRay] 🌐XX-1987'
   type: vless
   server: cdn.playremote.stream
   port: 443
@@ -1657,20 +802,46 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: '[OpenRay] 🌐XX-516'
+- name: '[OpenRay] 🌐XX-1095'
   type: vless
-  server: aws23-5f99.ir-learn.com
+  server: cdn.dobrotogether.fun
   port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
-  servername: aws23-5f99.ir-learn.com
+  servername: cdn.dobrotogether.fun
+  client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    path: /session-ws
+    headers:
+      Host: cdn.dobrotogether.fun
+- name: '[OpenRay] 🌐XX-1519'
+  type: vless
+  server: uk1.connectsuite.org
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+- name: '[OpenRay] 🌐XX-925'
+  type: vless
+  server: uk1.connectsuite.org
+  port: 443
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  udp: true
+  servername: uk1.connectsuite.org
+  tls: true
+  network: ws
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
 - name: 🇺🇸 United States, Chicago | 🌐 | [BL]
   type: vmess
-  server: cf.877771.xyz
+  server: cf.090227.xyz
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -1682,7 +853,7 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | 🌐 | [BL]-5
+- name: 🇺🇸 United States, Chicago | 🌐 | [BL]-2
   type: vmess
   server: cf.0sm.com
   port: 443
@@ -1696,9 +867,24 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🇺🇸 United States, Chicago | 🌐 | [BL]-6
+- name: 🇺🇸 United States, Chicago | [BL]
   type: vmess
-  server: cf.090227.xyz
+  server: cf.0sm.com
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, Chicago | [BL]-2
+  type: vmess
+  server: cf.877771.xyz
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -1710,6 +896,21 @@ proxies:
     path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
+- name: 🇺🇸 United States, Chicago | [BL]-3
+  type: vmess
+  server: cf.877771.xyz
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
 - name: trojan-blog.findlocaljobnetworkandbuildcommunityconnections.com
   type: trojan
   server: blog.findlocaljobnetworkandbuildcommunityconnections.com
@@ -1717,7 +918,7 @@ proxies:
   password: dba20dcb635e430fa4d3bfc303a149d2
   udp: true
   sni: blog.findlocaljobnetworkandbuildcommunityconnections.com
-- name: '[OpenRay] 🌐XX-1857'
+- name: '[OpenRay] 🌐XX-1800'
   type: vless
   server: 85d7c15fb5b2.xorvia.ir
   port: 443
@@ -1727,7 +928,7 @@ proxies:
   client-fingerprint: chrome
   tls: true
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-2000'
+- name: '[OpenRay] 🌐XX-1940'
   type: vless
   server: 1565446e5c.xorvia.ir
   port: 443
@@ -1737,7 +938,16 @@ proxies:
   client-fingerprint: chrome
   tls: true
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-165'
+- name: '[OpenRay] 🌐XX-368'
+  type: vless
+  server: tt.hysenvedio.top
+  port: 443
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  udp: true
+  servername: tt.hysenvedio.top
+  client-fingerprint: chrome
+  tls: true
+- name: '[OpenRay] 🌐XX-160'
   type: vless
   server: of.interviewpig.xyz
   port: 443
@@ -1747,45 +957,33 @@ proxies:
   client-fingerprint: chrome
   tls: true
   flow: xtls-rprx-vision
-- name: 🇩🇪 德国 | DEU 2
-  server: static5.cnavippanel.com
-  port: 6655
+- name: '[OpenRay] 🌐XX-442'
   type: vless
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
-  tls: true
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-  servername: tgju.org
-  client-fingerprint: edge
-  network: tcp
+  server: Free.TheVPNMethod.com
+  port: 8087
+  uuid: 9aba0477-e6bf-4eac-80aa-34600bda63fb
   udp: true
-- name: '[OpenRay] 🌐XX-1317'
-  type: vless
-  server: static5.cnavippanel.com
-  port: 6655
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
-  udp: true
-  servername: tgju.org
-  client-fingerprint: edge
-  tls: true
-  reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-- name: '[OpenRay] 🌐XX-1130'
-  type: vless
-  server: sub-edge-09x-1g.whitenw.net
-  port: 10490
-  uuid: c9fc8236-ab91-43c6-b110-5b356c4b8873
-  udp: true
-  servername: taxi.yandex.ru
+  servername: play.google.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
+    public-key: 7YBnzMzfJqc6fC8sN6Zz_6GphTDpJGv3GufKhyHwYFE
+    short-id: 1eb4b6ba
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-167'
+- name: '[OpenRay] 🌐XX-97'
+  type: vless
+  server: anycast-download.msemse.ru
+  port: 9443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: anycast-download.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: HfpiduQNQra-tG0600hSq2zybaoEqoRa64chL_xxzHY
+    short-id: 089727d3
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-162'
   type: vless
   server: 1c.hlclub.tech
   port: 27020
@@ -1800,20 +998,73 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-tunnel
-- name: '[OpenRay] 🌐XX-2076'
+- name: 🇺🇸 United States, Marietta | [BL]
   type: vless
-  server: cloud-de04.dynv6.net
+  server: x9f2.guiming.net
   port: 8443
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
   udp: true
-  servername: tradingview.com
+  servername: x9f2.guiming.net
   client-fingerprint: chrome
   tls: true
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🌐XX-1458'
+  network: ws
+  ws-opts:
+    path: /d8f3k2m9
+    headers:
+      Host: x9f2.guiming.net
+- name: '[OpenRay] 🌐XX-1282'
+  type: vless
+  server: sino.bestsellers1.site
+  port: 2083
+  uuid: c05d3961-78e2-4f9a-c80b-700b2d297d7d
+  udp: true
+  servername: sino.bestsellers1.site
+  client-fingerprint: chrome
+  tls: true
+  network: ws
+  ws-opts:
+    path: /
+- name: '[OpenRay] 🌐XX-603'
+  type: vless
+  server: zgo.dehumidifier.top
+  port: 8886
+  uuid: 7c09dc41-6cd8-49fb-9caa-243c1a3a1cc8
+  udp: true
+  servername: zgo.dehumidifier.top
+  tls: true
+  network: ws
+  ws-opts:
+    path: /asd65265a
+    headers:
+      Host: zgo.dehumidifier.top
+- name: '[OpenRay] 🌐XX-984'
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  servername: xinnusvpn.duckdns.org
+  client-fingerprint: ios
+  tls: true
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
+- name: 🇩🇪DE_5|1.2MB/s
+  type: vless
+  server: sub2.veylr.org
+  port: 8443
+  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
+  udp: true
+  servername: sub2.veylr.org
+  tls: true
+  network: ws
+  ws-opts:
+    path: /api/v2/updates?ed=2560fp=chrome
+    headers:
+      Host: veylr.org
+- name: '[OpenRay] 🌐XX-1407'
   type: vmess
   server: ven.spread-dev.com
   port: 8566
@@ -1828,35 +1079,7 @@ proxies:
     path: /b27d73a/
     headers:
       Host: ven.spread-dev.com
-- name: '[OpenRay] 🌐XX-1024'
-  type: vless
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  servername: xinnusvpn.duckdns.org
-  client-fingerprint: ios
-  tls: true
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
-- name: '[OpenRay] 🌐XX-859'
-  type: vless
-  server: sub2.veylr.org
-  port: 8443
-  uuid: dac794b9-5b6a-4015-9efc-df2f1b3a82f8
-  udp: true
-  servername: sub2.veylr.org
-  client-fingerprint: chrome
-  tls: true
-  network: ws
-  ws-opts:
-    path: /api/v2/updates?ed=2560
-    headers:
-      Host: veylr.org
-- name: '[OpenRay] 🌐XX-256'
+- name: '[OpenRay] 🌐XX-247'
   type: vmess
   server: sg2.spread-dev.com
   port: 8443
@@ -1870,47 +1093,48 @@ proxies:
     path: /a596c1dbbd730/
     headers:
       Host: sg2.spread-dev.com
-- name: '[OpenRay] 🌐XX-1329'
+- name: 🌐سرور-11
   type: vless
-  server: sino.bestsellers1.site
-  port: 2083
-  uuid: c05d3961-78e2-4f9a-c80b-700b2d297d7d
+  server: cache.loyalsmile.net
+  port: 2053
+  uuid: cb5a2b85-eef0-4c67-937f-cf2ed7960720
   udp: true
-  servername: sino.bestsellers1.site
+  servername: cache.loyalsmile.net
   client-fingerprint: chrome
   tls: true
   network: ws
   ws-opts:
-    path: /
-- name: 🇸🇬 新加坡 | SGP
+    path: /cache?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: cache.loyalsmile.net
+- name: '🇸🇬 新加坡 | SGP #1'
+  type: vmess
   server: sg2.spread-dev.com
   port: 8443
-  type: vmess
   uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
   alterId: 0
   cipher: auto
+  udp: true
   tls: true
-  alpn:
-  - ''
-  skip-cert-verify: true
   servername: sg2.spread-dev.com
   network: ws
   ws-opts:
     path: /a596c1dbbd730/
     headers:
       Host: sg2.spread-dev.com
+- name: 🇺🇸 United States | 🌐 | [BL]-8
+  type: vless
+  server: cf.meiqiu816.top
+  port: 2083
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   udp: true
-- name: '[OpenRay] 🌐XX-13'
-  type: vmess
-  server: leviko-de5285.shopingggg.ir
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
+  servername: cf.meiqiu816.top
+  client-fingerprint: ios
   tls: true
-  servername: xmfhlpy.com
-- name: '[OpenRay] 🌐XX-1258'
+  network: ws
+  ws-opts:
+    path: /cfws
+- name: '[OpenRay] 🌐XX-1211'
   type: vmess
   server: leviko-gb3457.shopingggg.ir
   port: 1270
@@ -1920,22 +1144,17 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '[OpenRay] 🌐XX-1155'
-  type: trojan
-  server: be1.vpnjantit.com
-  port: 8443
-  password: hgjkkjk66-vpnjantit.com
+- name: '[OpenRay] 🌐XX-11'
+  type: vmess
+  server: leviko-de5285.shopingggg.ir
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  sni: be1.vpnjantit.com
-- name: '[OpenRay] 🌐XX-2204'
-  type: vless
-  server: node-uk.connectsuite.org
-  port: 8443
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
-  udp: true
-  servername: node-uk.connectsuite.org
   tls: true
-- name: '[OpenRay] 🌐XX-1701'
+  servername: xmfhlpy.com
+- name: '[OpenRay] 🌐XX-1643'
   type: vmess
   server: leviko-at9219.shopingggg.ir
   port: 11371
@@ -1945,55 +1164,136 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '[OpenRay] 🌐XX-1750'
-  type: vless
-  server: e3bf4e19.barboskin.shop
+- name: '[OpenRay] 🌐XX-1111'
+  type: trojan
+  server: be1.vpnjantit.com
   port: 8443
-  uuid: 7140910a-214d-4381-a258-6cee91703f7d
+  password: hgjkkjk66-vpnjantit.com
   udp: true
-  servername: e3bf4e19.barboskin.shop
-  client-fingerprint: chrome
+  sni: be1.vpnjantit.com
+- name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  type: vless
+  server: sw3.abyssguard.online
+  port: 8443
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  udp: true
+  servername: sw3.abyssguard.online
+  client-fingerprint: qq
   tls: true
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2474'
-  type: vless
-  server: 15.204.73.189
-  port: 443
-  uuid: a061d5a3-c962-4d05-978d-b3e14d667165
+- name: 🇫🇷 法国 | FRA 3
+  server: ip5.934618.xyz
+  port: 55001
+  type: anytls
+  password: dongtaiwang.com
+  sni: ip5.934618.xyz
+  skip-cert-verify: true
   udp: true
-  servername: hive.codes
-  client-fingerprint: random
-  tls: true
-  reality-opts:
-    public-key: _dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc
-    short-id: c9
-- name: '[OpenRay] 🇺🇸US-2137'
+- name: '[OpenRay] 🇨🇦CA-8'
   type: vless
-  server: 193.42.38.158
+  server: 79.141.167.137
   port: 443
-  uuid: 224e5387-a8b9-43e1-b3ae-eef73fe1945c
+  uuid: f04d31ee-b6f8-41e3-9465-d91d5713f68d
   udp: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: 9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs
-    short-id: 2bbf564be527e2ca
+    public-key: IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg
+    short-id: 52b943d92ae0740f
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2679'
+- name: '[OpenRay] 🇺🇸US-2305'
   type: vless
-  server: 198.44.32.35
+  server: 185.206.170.102
   port: 443
-  uuid: aaa52d64-5904-4321-ada0-ab988893d73e
+  uuid: da0c11c7-d837-4727-a018-ee7ae38be7bd
   udp: true
-  servername: addons.mozilla.org
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: dKE4kAMr8YkxL_kSwgzLKu0QGU8C8iPrfgb09zRhfg8
+    short-id: bf073f62c1c2f9d3
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-978'
+  type: vless
+  server: 5.161.29.23
+  port: 443
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  udp: true
+  servername: www.python.org
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-2450'
+  type: vless
+  server: 5.161.16.83
+  port: 443
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+  udp: true
+  servername: www.oracle.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  network: raw
+- name: '[OpenRay] 🇺🇸US-1436'
+  type: vless
+  server: 143.246.138.123
+  port: 443
+  uuid: 6203df6c-58ef-4cc6-af5a-7e293057fb48
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: Paj_MAQXUwvQseElftM9WGuDef-EUbRkZPsPzzHsI2c
+    short-id: 0b470b3f4abe9ca2
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-1389'
+  type: vless
+  server: 79.141.172.225
+  port: 443
+  uuid: df8e499f-c469-4b96-b230-6d205b6281b7
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: -t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ
+    short-id: 6520e95e18259743
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-351'
+  type: vless
+  server: 38.180.90.30
+  port: 443
+  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
+    short-id: 1f0edd3675488f96
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-326'
+  type: vless
+  server: 64.83.63.197
+  port: 443
+  uuid: 0cca468f-92af-47a0-a162-46a13b5ad70e
+  udp: true
+  servername: gateway.icloud.com
   client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: lDYhNjhsj4RpX0tZyhk0z10Rx30mzXrHxHTQltvOiGo
-    short-id: e67f279d23d9870a
+    public-key: 9wSmlhxhO-PZH5s92MEzlHg_eC328dK1rNE6nuFUvlQ
+    short-id: e82ff743
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2668'
+- name: '[OpenRay] 🇺🇸US-2610'
   type: vless
   server: 38.189.62.62
   port: 443
@@ -2006,7 +1306,19 @@ proxies:
     public-key: 6BhtqrguCQnV4QSM176rTDAqcqgboIngiwhHY0YArmg
     short-id: ce8ab04b
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-895'
+- name: '[OpenRay] 🇺🇸US-2424'
+  type: vless
+  server: 15.204.73.189
+  port: 443
+  uuid: a061d5a3-c962-4d05-978d-b3e14d667165
+  udp: true
+  servername: hive.codes
+  client-fingerprint: random
+  tls: true
+  reality-opts:
+    public-key: _dEVhyu4A7XiGfGIjw_OmIHQSGQOC1RkjqFGI1yinRc
+    short-id: c9
+- name: '[OpenRay] 🇺🇸US-875'
   type: vless
   server: 64.188.1.142
   port: 443
@@ -2019,7 +1331,33 @@ proxies:
     public-key: OOXs7AeuYWLIN8cjcj2DKZpNkndVHo30FeEDPw6cmgY
     short-id: 6ba85179e30d4fc2
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-1962'
+- name: '[OpenRay] 🇬🇧GB-765'
+  type: vless
+  server: 45.43.75.165
+  port: 443
+  uuid: cc86a20a-0eb2-433c-bb2c-a4bf0bf4b2d8
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig
+    short-id: f5bb54654868998e
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-2621'
+  type: vless
+  server: 198.44.32.35
+  port: 443
+  uuid: aaa52d64-5904-4321-ada0-ab988893d73e
+  udp: true
+  servername: addons.mozilla.org
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: lDYhNjhsj4RpX0tZyhk0z10Rx30mzXrHxHTQltvOiGo
+    short-id: e67f279d23d9870a
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-1922'
   type: vless
   server: 195.123.240.202
   port: 443
@@ -2032,18 +1370,18 @@ proxies:
     public-key: aHhylDmJKn--tWe46ToBKG37oQcAIkK1LEqMUv271ls
     short-id: b62a206e928f79e5
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-1000'
+- name: '[OpenRay] 🇺🇸US-2092'
   type: vless
-  server: 5.161.29.23
+  server: 193.42.38.158
   port: 443
-  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+  uuid: 224e5387-a8b9-43e1-b3ae-eef73fe1945c
   udp: true
-  servername: www.python.org
+  servername: www.ubuntu.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
-    short-id: f79125b987dc2e81
+    public-key: 9v1RU3Tryalm3GfYhAVUZYrX1o6PPdoorUAzz0Nvigs
+    short-id: 2bbf564be527e2ca
   flow: xtls-rprx-vision
 - name: '[OpenRay] 🇨🇦CA-12'
   type: vless
@@ -2058,215 +1396,7 @@ proxies:
     public-key: ZvC8yC7lAmp7WPwUhcy6LLauM8O-gMmUpBh6kJQO8QA
     short-id: f7f234377cf6af72
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2503'
-  type: vless
-  server: 5.161.16.83
-  port: 443
-  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
-  udp: true
-  servername: www.oracle.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
-    short-id: bec997b2f7
-  network: raw
-- name: '[OpenRay] 🇬🇧GB-683'
-  type: vless
-  server: 178.214.127.50
-  port: 443
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
-  udp: true
-  servername: s4z21lap4a.mail.ru
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-693'
-  type: vless
-  server: 178.214.127.51
-  port: 443
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
-  udp: true
-  servername: s4z21lap4a.mail.ru
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-1465'
-  type: vless
-  server: 143.246.138.123
-  port: 443
-  uuid: 6203df6c-58ef-4cc6-af5a-7e293057fb48
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: Paj_MAQXUwvQseElftM9WGuDef-EUbRkZPsPzzHsI2c
-    short-id: 0b470b3f4abe9ca2
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-1417'
-  type: vless
-  server: 79.141.172.225
-  port: 443
-  uuid: df8e499f-c469-4b96-b230-6d205b6281b7
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: -t3Ja2o76YJsoP7NGmbLo6IizdSA1cPy7DHBRNpergQ
-    short-id: 6520e95e18259743
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇨🇦CA-8'
-  type: vless
-  server: 79.141.167.137
-  port: 443
-  uuid: f04d31ee-b6f8-41e3-9465-d91d5713f68d
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: IB0cimaWIrzQla0Lz2jPyQQkoSx7d99kU5TxMroOqVg
-    short-id: 52b943d92ae0740f
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2351'
-  type: vless
-  server: 185.206.170.102
-  port: 443
-  uuid: da0c11c7-d837-4727-a018-ee7ae38be7bd
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: dKE4kAMr8YkxL_kSwgzLKu0QGU8C8iPrfgb09zRhfg8
-    short-id: bf073f62c1c2f9d3
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-339'
-  type: vless
-  server: 64.83.63.197
-  port: 443
-  uuid: 0cca468f-92af-47a0-a162-46a13b5ad70e
-  udp: true
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 9wSmlhxhO-PZH5s92MEzlHg_eC328dK1rNE6nuFUvlQ
-    short-id: e82ff743
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-397'
-  type: vless
-  server: 31.76.91.98
-  port: 443
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-  udp: true
-  servername: fuji.etherhub.cc
-  client-fingerprint: safari
-  tls: true
-  reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: bd6f67b6b2152b45
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-364'
-  type: vless
-  server: 38.180.90.30
-  port: 443
-  uuid: d2f54800-2f9d-47e8-b358-823db05b6fb4
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: 8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU
-    short-id: 1f0edd3675488f96
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-772'
-  type: vless
-  server: 45.43.75.165
-  port: 443
-  uuid: cc86a20a-0eb2-433c-bb2c-a4bf0bf4b2d8
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: H3p7T8-YsWTBLOHSgMEnvA9kJeJb4lPJA552ATNcuig
-    short-id: f5bb54654868998e
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇭🇰HK-25'
-  type: vless
-  server: 209.9.201.184
-  port: 443
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  udp: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-  tls: true
-  reality-opts:
-    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
-    short-id: e9d638b375f67e5b
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇭🇰HK-110'
-  type: vless
-  server: 42.200.230.114
-  port: 443
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  udp: true
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-  tls: true
-  reality-opts:
-    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
-    short-id: f3d8f175622f37
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-995'
-  type: vless
-  server: 144.31.125.60
-  port: 443
-  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
-  udp: true
-  servername: www.intel.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
-    short-id: 85c86a9863
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇭🇰HK-3'
-  type: vless
-  server: 8.210.92.38
-  port: 443
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  udp: true
-  servername: www.ebay.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇮🇱IL-81'
-  type: vless
-  server: 109.66.98.77
-  port: 443
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  udp: true
-  servername: 3635cct.nl20.h1clayd.shop
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-    short-id: ba451acdec853fb8
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-326'
+- name: '[OpenRay] 🇬🇧GB-324'
   type: vless
   server: 82.41.188.73
   port: 443
@@ -2292,7 +1422,46 @@ proxies:
     public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
     short-id: ba451acdec853fb8
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-831'
+- name: '[OpenRay] 🇮🇱IL-75'
+  type: vless
+  server: 109.66.98.77
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: 3635cct.nl20.h1clayd.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇦🇪AE-37'
+  type: vless
+  server: 31.56.214.236
+  port: 443
+  uuid: 0139a115-6885-4a78-85f4-cca41306b416
+  udp: true
+  servername: de.autoparts244.net
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg
+    short-id: e6ca1c6d68a99ce6
+  flow: xtls-rprx-vision
+- name: 🌐سرور-7
+  type: vless
+  server: 109.176.202.7
+  port: 443
+  uuid: 7f116341-0109-4266-875b-828176e74040
+  udp: true
+  servername: id-nl-01.mintrocket.org
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
+    short-id: fee1f986a72444db
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-823'
   type: vless
   server: 198.105.112.30
   port: 443
@@ -2305,58 +1474,42 @@ proxies:
     public-key: J-YB9xKOF8dI1qha6Hyjpm9XUOcxb87RqGlqncgy3zU
     short-id: f40f9a1f47ea4429
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-2084'
+- name: '[OpenRay] 🇮🇹IT-25'
   type: vless
-  server: 5.161.18.186
+  server: 82.24.154.22
   port: 443
-  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
   udp: true
-  servername: www.ya.ru
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
-    short-id: 82ac653a007b1ae8
-  flow: xtls-rprx-vision
-  network: raw
-- name: '[OpenRay] 🇩🇪DE-58'
-  type: vless
-  server: 31.172.71.141
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  servername: anytype.io
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇩🇪DE-208'
-  type: vless
-  server: 195.252.179.56
-  port: 443
-  uuid: 2af1d1f7-aabf-0004-9827-2a5d263bd59e
-  udp: true
-  servername: key-master-saver.com
+  servername: f3b21at.de23.hopnode.icu
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  flow: xtls-rprx-vision
-- name: 🌐سرور-5
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+- name: '[OpenRay] 🇬🇧GB-470'
   type: vless
-  server: 130.12.242.106
+  server: 82.41.188.158
   port: 443
-  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
   udp: true
-  servername: deepl.com
-  client-fingerprint: chrome
+  servername: f3b21at.de23.hopnode.icu
+  client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
-    short-id: 15affa0af66dfc79
+    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
+    short-id: 08485ad122fafbd5
+- name: '[OpenRay] 🇸🇪SE-64'
+  type: vless
+  server: 94.126.225.119
+  port: 443
+  uuid: 3e5a3850-35d1-4e6d-9028-33a65af4903b
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 0UU8Ko7mNFGspv-PWgpn5I4NUmKP81TJLJJDcUn_iCY
+    short-id: 0158b5b2be800c56
   flow: xtls-rprx-vision
 - name: '[OpenRay] 🇳🇱NL-9'
   type: vless
@@ -2371,18 +1524,82 @@ proxies:
     public-key: IzaPcjmstQaKL_JxeVY-y_buKnIb8bBmddOsYSokT0A
     short-id: 69b3801f8bc7f02b
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-658'
+- name: '[OpenRay] 🇺🇸US-680'
   type: vless
-  server: 144.31.179.104
+  server: 149.33.28.231
   port: 443
-  uuid: 238aaab9-46cd-4b07-bc91-c006275dcb1c
+  uuid: c2b8afb8-4421-4dd6-acc4-4000d6a9378d
   udp: true
-  servername: api.orechkin.store
+  servername: www.ubuntu.com
   client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
-    short-id: a010989006a71b7d
+    public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
+    short-id: 6a6680c01e3f601a
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-480'
+  type: vless
+  server: 82.38.129.56
+  port: 443
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+    short-id: ebd1708404ef1393
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇳🇱NL-306'
+  type: vless
+  server: 98.142.252.155
+  port: 443
+  uuid: 2418be7f-eba6-4816-af52-91d6dd12fa97
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: vft_AQI7N5nuEmVTQOCTdvBptu8IJhUFxti34pMIr3I
+    short-id: 4798be7de4e76503
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-973'
+  type: vless
+  server: 144.31.125.60
+  port: 443
+  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
+  udp: true
+  servername: www.intel.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
+    short-id: 85c86a9863
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇩🇪DE-202'
+  type: vless
+  server: 195.252.179.56
+  port: 443
+  uuid: 2af1d1f7-aabf-0004-9827-2a5d263bd59e
+  udp: true
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-2669'
+  type: vless
+  server: 104.224.47.123
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   flow: xtls-rprx-vision
 - name: '[OpenRay] 🇳🇱NL-51'
   type: vless
@@ -2397,7 +1614,108 @@ proxies:
     public-key: JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg
     short-id: fbdbf5ffcf9db4f5
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇪🇸ES-41'
+- name: '[OpenRay] 🇺🇸US-977'
+  type: vless
+  server: 104.224.47.223
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-264'
+  type: vless
+  server: 144.31.179.119
+  port: 443
+  uuid: f1922178-9f16-4084-ba86-a4c36831e439
+  udp: true
+  servername: api.orechkin.store
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+    short-id: a010989006a71b7d
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇩🇪DE-54'
+  type: vless
+  server: 31.172.71.141
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  servername: anytype.io
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-640'
+  type: vless
+  server: 144.31.179.104
+  port: 443
+  uuid: 238aaab9-46cd-4b07-bc91-c006275dcb1c
+  udp: true
+  servername: api.orechkin.store
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+    short-id: a010989006a71b7d
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-297'
+  type: vless
+  server: 144.31.179.104
+  port: 443
+  uuid: 16006edf-5d81-4b94-9053-87a3c7f7b1f4
+  udp: true
+  servername: api.orechkin.store
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+    short-id: a010989006a71b7d
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-714'
+  type: vless
+  server: 104.224.47.122
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-429'
+  type: vless
+  server: 104.224.47.158
+  port: 443
+  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
+  udp: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇩🇪DE-117'
+  type: vless
+  server: 78.47.57.251
+  port: 443
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+  udp: true
+  servername: www.asus.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇪🇸ES-40'
   type: vless
   server: 154.62.226.179
   port: 443
@@ -2410,18 +1728,44 @@ proxies:
     public-key: SXEvAlWSpx8VROCOaaExX_U8UIvs7yzGVgJ1yssN9lA
     short-id: e2632df1b15fa649
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-485'
+- name: '[OpenRay] 🇩🇪DE-23'
   type: vless
-  server: 82.38.129.56
+  server: 91.98.98.152
   port: 443
-  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  udp: true
+  servername: www.asus.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇦UA-51'
+  type: vless
+  server: 46.28.65.25
+  port: 443
+  uuid: ec1195e3-3dba-455b-b289-87c54b105c73
   udp: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
-    short-id: ebd1708404ef1393
+    public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
+    short-id: bcc73a37f53824d1
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇳🇱NL-88'
+  type: vless
+  server: 37.1.205.252
+  port: 443
+  uuid: 7e78dd2f-80df-4454-9d3e-5818da31d9ad
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: MgWLj5vkaCJYdmKXeI-tIO0zHNnsNkfT2vrS7yDdxms
+    short-id: a21bbb7f47b9b7e6
   flow: xtls-rprx-vision
 - name: '@iran_v2ray1'
   type: vless
@@ -2436,159 +1780,46 @@ proxies:
     public-key: wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg
     short-id: 98753667b2406829
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-276'
+- name: '[OpenRay] 🇬🇧GB-593'
   type: vless
-  server: 144.31.179.119
+  server: 31.77.10.49
   port: 443
-  uuid: f1922178-9f16-4084-ba86-a4c36831e439
+  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
   udp: true
-  servername: api.orechkin.store
+  servername: www.nvidia.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
-    short-id: a010989006a71b7d
+    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
+    short-id: b7f1063a40
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇩🇪DE-121'
+- name: '[OpenRay] 🇬🇧GB-683'
   type: vless
-  server: 78.47.57.251
+  server: 136.148.172.228
   port: 443
-  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   udp: true
-  servername: www.asus.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
-    short-id: a7eaa85e1caf87f3
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇩🇪DE-24'
-  type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  servername: www.asus.com
+  servername: ad3b88t.se5.h1clayd.shop
   client-fingerprint: firefox
   tls: true
   reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-475'
+- name: '[OpenRay] 🇩🇪DE-160'
   type: vless
-  server: 82.41.188.158
-  port: 443
-  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
-  udp: true
-  servername: f3b21at.de23.hopnode.icu
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
-    short-id: 08485ad122fafbd5
-- name: '[OpenRay] 🇺🇸US-2727'
-  type: vless
-  server: 104.224.47.123
-  port: 443
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  udp: true
-  servername: mother-earth.fyi
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇮🇹IT-26'
-  type: vless
-  server: 82.24.154.22
-  port: 443
-  uuid: 0381455c-bfd2-44f0-8537-127e168a04a1
-  udp: true
-  servername: f3b21at.de23.hopnode.icu
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: lneTk9CP66okHF_VgXVaSj_QNpRzEmvrAmRxmux5JVU
-    short-id: 08485ad122fafbd5
-- name: '[OpenRay] 🇺🇸US-699'
-  type: vless
-  server: 149.33.28.231
-  port: 443
-  uuid: c2b8afb8-4421-4dd6-acc4-4000d6a9378d
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: firefox
-  tls: true
-  reality-opts:
-    public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
-    short-id: 6a6680c01e3f601a
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇺🇸US-442'
-  type: vless
-  server: 104.224.47.158
-  port: 443
-  uuid: 67289a8d-0af5-40cb-84ba-8574bf65650e
-  udp: true
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇩🇪DE-401'
-  type: vless
-  server: 89.19.49.175
-  port: 443
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
-    short-id: f0b83ca39040cf62
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇦🇪AE-84'
-  type: vless
-  server: 181.215.18.22
-  port: 443
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
-  udp: true
-  servername: www.ubuntu.com
-  client-fingerprint: random
-  tls: true
-  reality-opts:
-    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
-    short-id: fac2b6838ebd77f9
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇪🇸ES-15'
-  type: vless
-  server: 79.108.164.182
-  port: 443
-  uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
-  udp: true
-  servername: swe.srv.hiddenmedia.pw
-  client-fingerprint: chrome
-  tls: true
-  reality-opts:
-    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
-    short-id: e496f788cd4b7402
-  flow: xtls-rprx-vision
-- name: '[OpenRay] 🇧🇷BR-114'
-  type: vless
-  server: 201.58.189.40
+  server: 45.141.119.66
   port: 443
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   udp: true
-  servername: plcdn-a1.msemse.ru
-  client-fingerprint: firefox
+  servername: swi-mws.msemse.ru
+  client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
+    public-key: nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw
+    short-id: eb13cdb2a5bce514
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-840'
+- name: '[OpenRay] 🇬🇧GB-832'
   type: vless
   server: 31.77.129.187
   port: 443
@@ -2602,88 +1833,810 @@ proxies:
     short-id: fafeb7d1fb8c
   flow: xtls-rprx-vision
   network: raw
-- name: '[OpenRay] 🇳🇱NL-91'
+- name: '[OpenRay] 🇺🇸US-1090'
   type: vless
-  server: 37.1.205.252
+  server: 5.161.18.186
   port: 443
-  uuid: 7e78dd2f-80df-4454-9d3e-5818da31d9ad
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  udp: true
+  servername: www.ya.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-2043'
+  type: vless
+  server: 5.161.18.186
+  port: 443
+  uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+  udp: true
+  servername: www.ya.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+    short-id: 82ac653a007b1ae8
+  flow: xtls-rprx-vision
+  network: raw
+- name: '[OpenRay] 🇬🇧GB-604'
+  type: vless
+  server: 82.41.162.192
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-837'
+  type: vless
+  server: 136.148.172.228
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: a17658g.se5.h1clayd.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: vXbfx5r_DgRFdZPVVaD1SaP5ZNGx5Izg_xITR1WS1SI
+    short-id: 2dbcb3b09d06e9fc
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 85238ecc0656
+- name: '[OpenRay] 🇬🇧GB-481'
+  type: vless
+  server: 82.41.188.91
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: 🌐سرور-8
+  type: vless
+  server: 45.137.201.245
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: bl3-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇪🇸ES-14'
+  type: vless
+  server: 79.108.164.182
+  port: 443
+  uuid: 12f2c5df-affe-48f1-bd49-614288282dd1
+  udp: true
+  servername: swe.srv.hiddenmedia.pw
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
+    short-id: e496f788cd4b7402
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇱IL-4'
+  type: vless
+  server: 109.66.98.207
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: random
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇹IT-6'
+  type: vless
+  server: 45.137.201.93
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: bl3-mwscloud.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-623'
+  type: vless
+  server: 82.22.40.107
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-678'
+  type: vless
+  server: 82.22.41.62
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: usher.ttvnw.net
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-263'
+  type: vless
+  server: 82.41.188.67
+  port: 443
+  uuid: 97095dcd-28c1-40c6-be6f-aa1679119586
+  udp: true
+  servername: 9adc8ft.pl14.hopnode.icu
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc
+    short-id: a617e095283c19d1
+- name: '[OpenRay] 🇭🇰HK-123'
+  type: vless
+  server: 82.24.145.26
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: '[OpenRay] 🇮🇹IT-44'
+  type: vless
+  server: 45.137.201.170
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: bl2-mwscloud.msemse.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4
+    short-id: 165392389d994467
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇧🇷BR-119'
+  type: vless
+  server: 177.202.71.170
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇹IT-27'
+  type: vless
+  server: 82.24.154.10
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇱IL-34'
+  type: vless
+  server: 64.176.171.17
+  port: 443
+  uuid: 4d315835-150b-487f-af54-b17bf9d13eea
+  udp: true
+  servername: www.tau.ac.il
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: rMw-paC-6_MtAsw_bRoTGQ92SoIpVij8nu4rylJ_rwo
+    short-id: af56ef3502da0b97
+  flow: xtls-rprx-vision
+- name: '@ICV2RAY'
+  type: vless
+  server: 2.27.27.33
+  port: 443
+  uuid: 43948542-5c01-4fc3-bf42-e339e9ca3fbe
+  udp: true
+  servername: pimg.mycdn.me
+  client-fingerprint: random
+  tls: true
+  reality-opts:
+    public-key: B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E
+  network: xhttp
+- name: '[OpenRay] 🇺🇸US-1050'
+  type: vless
+  server: 82.22.41.57
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-1370'
+  type: vless
+  server: 82.22.41.5
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: usher.ttvnw.net
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
+    short-id: db6c5ea1b87e1f59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇧🇷BR-105'
+  type: vless
+  server: 201.58.189.40
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇷🇴RO-10'
+  type: vless
+  server: 85.90.196.146
+  port: 443
+  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
   udp: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: MgWLj5vkaCJYdmKXeI-tIO0zHNnsNkfT2vrS7yDdxms
-    short-id: a21bbb7f47b9b7e6
+    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
+    short-id: 01312a10bde874ca
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇬🇧GB-600'
+- name: '[OpenRay] 🇭🇰HK-119'
   type: vless
-  server: 31.77.10.49
+  server: 82.24.145.26
   port: 443
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   udp: true
-  servername: www.nvidia.com
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇨🇭CH-56'
+  type: vless
+  server: 84.75.64.108
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: bcd707t.es21.hopnode.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
+    short-id: 44c5c40fa91e2b97
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🌐XX-1389'
+  type: vless
+  server: 130.12.242.106
+  port: 443
+  uuid: bc058e69-0444-4c7b-98da-bd67f0b143da
+  udp: true
+  servername: deepl.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
+    short-id: 15affa0af66dfc79
+  flow: xtls-rprx-vision
+  network: raw
+- name: '[OpenRay] 🇺🇸US-1008'
+  type: vless
+  server: 144.31.150.13
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-238'
+  type: vless
+  server: 217.12.194.217
+  port: 443
+  uuid: b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5
+  udp: true
+  servername: www.ubuntu.com
   client-fingerprint: chrome
   tls: true
   reality-opts:
-    public-key: Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE
-    short-id: b7f1063a40
+    public-key: vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg
+    short-id: f4f407b71158930d
   flow: xtls-rprx-vision
-- name: '[OpenRay] 🇳🇱NL-66'
-  type: vless
-  server: 2.59.183.167
+- name: 🇩🇪 德国 | DEU 3
+  server: 144.31.150.26
   port: 443
-  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
   udp: true
-  servername: www.samsung.com
+- name: 🇩🇪 德国 | DEU 5
+  server: 144.31.150.14
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: '[OpenRay] 🇺🇸US-492'
+  type: vless
+  server: 144.31.150.19
+  port: 443
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  udp: true
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇱IL-44'
+  type: vless
+  server: 109.66.98.207
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
   client-fingerprint: random
   tls: true
   reality-opts:
-    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
-    short-id: a1b2c3d4
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: '[OpenRay] 🇬🇧GB-259'
+  type: vless
+  server: 158.220.84.72
+  port: 443
+  uuid: 9bcd93df-1076-4c4e-93da-b9cd6692883a
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: JXS-oitxdu898PMH3VT1UZAyxyIBk4esnynFM2o-cyk
+    short-id: afbd2910579c9849
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇸US-1818'
+  type: vless
+  server: 48.102.167.68
+  port: 443
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  udp: true
+  servername: www.asus.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8
+    short-id: b79e34c67850ba15
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇧🇷BR-34'
+  type: vless
+  server: 140.99.164.184
+  port: 443
+  uuid: 0a769f28-2789-49bf-97ce-e7d6bb736577
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8
+    short-id: d99d912db48510d1
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇹🇷TR-10'
+  type: vless
+  server: 188.132.174.106
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇻🇪VE-3'
+  type: vless
+  server: 38.17.65.114
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇺🇦UA-33'
+  type: vless
+  server: 46.28.64.160
+  port: 443
+  uuid: 351955cd-fcd8-437a-85fa-1e8f223aa662
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg
+    short-id: 532e18d89700dc9b
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇻🇪VE-12'
+  type: vless
+  server: 38.17.64.196
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇩🇪DE-217'
+  type: vless
+  server: 185.194.217.195
+  port: 443
+  uuid: 260904d4-2062-4f10-9480-3a0115dc8338
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: bdcuYOy6g6hYqnGJt53JV0M-crFiMeiup0ADp6h0O1Q
+    short-id: 3d22da55714fbd22
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇸🇦SA-3'
+  type: vless
+  server: 185.253.118.245
+  port: 443
+  uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+    short-id: cd62f7ddf72a2dcc
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-879'
+  type: vless
+  server: 82.41.162.208
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
+- name: '[OpenRay] 🇲🇩MD-2'
+  type: vless
+  server: 195.20.19.203
+  port: 443
+  uuid: 0bffd813-8ab5-490d-8a75-681661ca5481
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: NZyZcaGHgMSukCFHiZp2wFpAjqtZ-Ygpp0TPyVbpU1s
+    short-id: 5b98ad2859b5669b
+  flow: xtls-rprx-vision
+- name: vless-45.86.61.133
+  type: vless
+  server: 45.86.61.133
+  port: 443
+  uuid: e2f3ddd0-10f1-421f-b684-4c943986da65
+  udp: true
+  servername: deepl.com
+  client-fingerprint: qq
+  tls: true
+  reality-opts:
+    public-key: GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs
+    short-id: 15affa0af66dfc79
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇩🇪DE-5'
+  type: vless
+  server: 161.97.160.224
+  port: 443
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+  udp: true
+  servername: passport.yandex.ru
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇧🇷BR-127'
+  type: vless
+  server: 151.243.137.69
+  port: 443
+  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
+    short-id: 6e2db02bd362b772
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇬🇧GB-147'
+  type: vless
+  server: 82.41.188.91
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: c739cet.pl6.hopnode.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI
+    short-id: 4fe1be6dc5eb3a59
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇧🇬BG-2'
+  type: vless
+  server: 195.123.226.21
+  port: 443
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  udp: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇱IL-40'
+  type: vless
+  server: 79.182.72.230
+  port: 443
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  udp: true
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇭🇰HK-100'
+  type: vless
+  server: 82.24.145.119
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 8cc3e3t.us14.garnetvale.icu
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇭🇰HK-20'
+  type: vless
+  server: 82.24.145.119
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: a67a39g.us14.garnetvale.icu
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- name: '[OpenRay] 🇬🇧GB-393'
+  type: vless
+  server: 31.76.91.98
+  port: 443
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
+  udp: true
+  servername: fuji.etherhub.cc
+  client-fingerprint: safari
+  tls: true
+  reality-opts:
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇹IT-7'
+  type: vless
+  server: 213.109.192.190
+  port: 443
+  uuid: 20eb78d7-e975-4ec0-8002-aa36cdcde91e
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: bGs_UYETHOAXGOCA2hw6mr6ELRK83fNkmyXv42-DPhc
+    short-id: 4ed57c6cd3bc1096
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇯🇵JP-42'
+  type: vless
+  server: 96.62.214.20
+  port: 443
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: D2W-BzoDiBX29dF2xRIVPxke9RfMG2JH5RA1Q99MpiA
+    short-id: 4c9c63a5f4c30175
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇱IL-7'
+  type: vless
+  server: 79.182.72.146
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇮🇳IN-77'
+  type: vless
+  server: 217.217.250.170
+  port: 443
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  udp: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇫🇮FI-33'
+  type: vless
+  server: 164.5.225.111
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  flow: xtls-rprx-vision
+- name: '[OpenRay] 🇹🇷TR-9'
+  type: vless
+  server: 188.132.174.143
+  port: 443
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  udp: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: chrome
+  tls: true
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  network: grpc
+  grpc-opts:
+    grpc-service-name: f285e2f0f29d
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - '[OpenRay] 🌐XX-195'
+  - '[OpenRay] 🌐XX-189'
   - 美国4|@ripaojiedian
   - US【高速节点：https://vip.a3f.xyz】2
-  - '[OpenRay] 🇬🇧GB-344'
-  - 🌐سرور-3
-  - 🌐سرور-4
-  - '[OpenRay] 🌐XX-47'
-  - '[OpenRay] 🌐XX-405'
-  - '[OpenRay] 🌐XX-1839'
-  - '[OpenRay] 🌐XX-2228'
-  - '[OpenRay] 🌐XX-852'
-  - 🇸🇬 新加坡 | SGP 2
-  - '[OpenRay] 🌐XX-531'
-  - '[OpenRay] 🌐XX-444'
-  - '[OpenRay] 🌐XX-313'
-  - '[OpenRay] 🌐XX-2070'
-  - 🇵🇱 Poland, Warsaw | [BL]
-  - '[OpenRay] 🌐XX-615'
-  - '[OpenRay] 🌐XX-1852'
-  - 🌐سرور
-  - '[OpenRay] 🌐XX-1304'
-  - '[OpenRay] 🌐XX-304'
-  - '[OpenRay] 🌐XX-2186'
-  - '[OpenRay] 🌐XX-88'
-  - '[OpenRay] 🌐XX-1586'
-  - '[OpenRay] 🌐XX-769'
-  - '[OpenRay] 🌐XX-538'
-  - '[OpenRay] 🌐XX-1289'
-  - '[OpenRay] 🌐XX-1609'
-  - '[OpenRay] 🌐XX-58'
-  - '[OpenRay] 🌐XX-914'
-  - '@Archive_android'
-  - '[OpenRay] 🌐XX-686'
-  - 🌐سرور-2
-  - '[OpenRay] 🌐XX-1461'
-  - '[OpenRay] 🌐XX-1190'
-  - '[OpenRay] 🌐XX-314'
-  - '[OpenRay] 🌐XX-977'
+  - '[OpenRay] 🇬🇧GB-342'
+  - 🌐سرور-5
+  - 🌐سرور-6
+  - '[OpenRay] 🌐XX-390'
+  - 美国5|@ripaojiedian
+  - '[OpenRay] 🌐XX-426'
+  - '[OpenRay] 🌐XX-1242'
+  - '[OpenRay] 🌐XX-486'
+  - '[OpenRay] 🌐XX-166'
+  - '[OpenRay] 🌐XX-168'
+  - '[OpenRay] 🌐XX-1410'
+  - '[OpenRay] 🌐XX-293'
+  - '[OpenRay] 🌐XX-516'
+  - '[OpenRay] 🌐XX-1782'
+  - '[OpenRay] 🌐XX-1258'
+  - '[OpenRay] 🌐XX-2159'
+  - '[OpenRay] 🌐XX-2120'
+  - '[OpenRay] 🌐XX-461'
+  - '[OpenRay] 🌐XX-2004'
+  - '[OpenRay] 🌐XX-303'
+  - '[OpenRay] 🌐XX-1531'
+  - '[OpenRay] 🌐XX-83'
   - '[OpenRay] 🌐XX-508'
-  - '[OpenRay] 🌐XX-1919'
+  - '[OpenRay] 🌐XX-55'
+  - 🌐سرور
+  - 🌐سرور-2
+  - '[OpenRay] 🌐XX-737'
+  - '[OpenRay] 🌐XX-817'
+  - '[OpenRay] 🌐XX-296'
+  - '[OpenRay] 🌐XX-880'
+  - '[OpenRay] 🌐XX-54'
+  - '[OpenRay] 🌐XX-659'
+  - '[OpenRay] 🌐XX-1554'
+  - '[OpenRay] 🌐XX-576'
+  - '[OpenRay] 🌐XX-1143'
+  - '[OpenRay] 🌐XX-2032'
+  - '[OpenRay] 🌐XX-940'
+  - '[OpenRay] 🌐XX-1116'
+  - '[OpenRay] 🌐XX-783'
+  - '[OpenRay] 🌐XX-1438'
   - 🇺🇸 United States | 🌐 | [BL]
   - 🇺🇸 United States | 🌐 | [BL]-2
   - 🇺🇸 United States | 🌐 | [BL]-3
@@ -2691,184 +2644,177 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL]-5
   - 🇺🇸 United States | 🌐 | [BL]-6
   - 🇺🇸 United States | 🌐 | [BL]-7
-  - 🇺🇸 United States | 🌐 | [BL]-8
-  - 🇺🇸 United States | 🌐 | [BL]-9
-  - 🇺🇸 United States | 🌐 | [BL]-10
-  - 🇺🇸 United States | 🌐 | [BL]-11
-  - 🇺🇸 United States | 🌐 | [BL]-12
-  - 🇺🇸 United States | 🌐 | [BL]-13
-  - 🇺🇸 United States | 🌐 | [BL]-14
-  - 🇺🇸 United States | 🌐 | [BL]-15
-  - 🇺🇸 United States | 🌐 | [BL]-16
-  - 🇺🇸 United States | 🌐 | [BL]-17
-  - 🇺🇸 United States | 🌐 | [BL]-18
-  - 🇺🇸 United States | 🌐 | [BL]-19
-  - 🇺🇸 United States | 🌐 | [BL]-20
-  - '[OpenRay] 🌐XX-818'
-  - 🇺🇸 United States | 🌐 | [BL]-21
-  - 🇺🇸 United States | 🌐 | [BL]-22
-  - '[OpenRay] 🌐XX-1489'
-  - 🇺🇸 United States | 🌐 | [BL]-23
-  - 🇺🇸 United States | 🌐 | [BL]-24
-  - 🇺🇸 United States | 🌐 | [BL]-25
-  - 🇺🇸 United States | 🌐 | [BL]-26
-  - 🇺🇸 United States | 🌐 | [BL]-27
-  - 🇺🇸 United States | 🌐 | [BL]-28
-  - 🇺🇸 United States | 🌐 | [BL]-29
-  - 🇺🇸 United States | 🌐 | [BL]-30
-  - 🇺🇸 United States | 🌐 | [BL]-31
-  - 🇺🇸 United States | 🌐 | [BL]-32
-  - 🇺🇸 United States | 🌐 | [BL]-33
-  - 🇺🇸 United States | 🌐 | [BL]-34
-  - 🇺🇸 United States | 🌐 | [BL]-35
-  - 🇺🇸 United States | 🌐 | [BL]-36
-  - 🇺🇸 United States | 🌐 | [BL]-37
-  - 🇺🇸 United States | 🌐 | [BL]-38
-  - 🇺🇸 United States | 🌐 | [BL]-39
-  - '[OpenRay] 🌐XX-1160'
-  - 🇺🇸 United States | 🌐 | [BL]-40
-  - 🇺🇸 United States | 🌐 | [BL]-41
-  - 🇺🇸 United States | 🌐 | [BL]-42
-  - 🇺🇸 United States | 🌐 | [BL]-43
-  - 🇺🇸 United States | 🌐 | [BL]-44
-  - 🇺🇸 United States | 🌐 | [BL]-45
-  - 🇺🇸 United States | 🌐 | [BL]-46
-  - 🇺🇸 United States | 🌐 | [BL]-47
-  - 🇺🇸 United States | 🌐 | [BL]-48
-  - 🇺🇸 United States | 🌐 | [BL]-49
-  - 🇺🇸 United States | 🌐 | [BL]-50
-  - 🇺🇸 United States | 🌐 | [BL]-51
-  - 🇺🇸 United States | 🌐 | [BL]-52
-  - 🇺🇸 United States | 🌐 | [BL]-53
-  - 🇺🇸 United States | 🌐 | [BL]-54
-  - 🇺🇸 United States | 🌐 | [BL]-55
-  - 🇺🇸 United States | 🌐 | [BL]-56
-  - 🇺🇸 United States | 🌐 | [BL]-57
-  - 🇺🇸 United States | 🌐 | [BL]-58
-  - 🇺🇸 United States | 🌐 | [BL]-59
-  - 🇺🇸 United States | 🌐 | [BL]-60
-  - 🇺🇸 United States | 🌐 | [BL]-61
-  - 🇺🇸 United States | 🌐 | [BL]-62
-  - 🇺🇸 United States | 🌐 | [BL]-63
-  - 🇺🇸 United States | 🌐 | [BL]-64
-  - 🇺🇸 United States | 🌐 | [BL]-65
-  - 🇺🇸 United States | 🌐 | [BL]-66
-  - 🇺🇸 United States | 🌐 | [BL]-67
-  - 🌐 Anycast-IP | 🇨🇦 | [BL]
-  - '[OpenRay] 🌐XX-414'
-  - 🇺🇸 United States | 🌐 | [BL]-68
-  - '[OpenRay] 🌐XX-1280'
-  - '[OpenRay] 🌐XX-2098'
-  - '[OpenRay] 🌐XX-299'
-  - '[OpenRay] 🌐XX-1814'
-  - '[OpenRay] 🌐XX-828'
-  - 🇺🇸 United States | 🌐 | [BL]-69
-  - '[OpenRay] 🌐XX-747'
-  - '[OpenRay] 🌐XX-1140'
-  - '[OpenRay] 🌐XX-2052'
-  - '[OpenRay] 🌐XX-516'
+  - '[OpenRay] 🌐XX-494'
+  - '[OpenRay] 🌐XX-2031'
+  - '[OpenRay] 🌐XX-1860'
+  - '[OpenRay] 🌐XX-288'
+  - '[OpenRay] 🌐XX-1233'
+  - '[OpenRay] 🌐XX-1755'
+  - '[OpenRay] 🌐XX-793'
+  - '[OpenRay] 🌐XX-715'
+  - '[OpenRay] 🌐XX-512'
+  - '[OpenRay] 🌐XX-398'
+  - '[OpenRay] 🌐XX-1987'
+  - '[OpenRay] 🌐XX-1095'
+  - '[OpenRay] 🌐XX-1519'
+  - '[OpenRay] 🌐XX-925'
   - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]-5
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]-6
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]-2
+  - 🇺🇸 United States, Chicago | [BL]
+  - 🇺🇸 United States, Chicago | [BL]-2
+  - 🇺🇸 United States, Chicago | [BL]-3
   - trojan-blog.findlocaljobnetworkandbuildcommunityconnections.com
-  - '[OpenRay] 🌐XX-1857'
-  - '[OpenRay] 🌐XX-2000'
-  - '[OpenRay] 🌐XX-165'
-  - 🇩🇪 德国 | DEU 2
-  - '[OpenRay] 🌐XX-1317'
-  - '[OpenRay] 🌐XX-1130'
-  - '[OpenRay] 🌐XX-167'
-  - '[OpenRay] 🌐XX-2076'
-  - '[OpenRay] 🌐XX-1458'
-  - '[OpenRay] 🌐XX-1024'
-  - '[OpenRay] 🌐XX-859'
-  - '[OpenRay] 🌐XX-256'
-  - '[OpenRay] 🌐XX-1329'
-  - 🇸🇬 新加坡 | SGP
-  - '[OpenRay] 🌐XX-13'
-  - '[OpenRay] 🌐XX-1258'
-  - '[OpenRay] 🌐XX-1155'
-  - '[OpenRay] 🌐XX-2204'
-  - '[OpenRay] 🌐XX-1701'
-  - '[OpenRay] 🌐XX-1750'
-  - '[OpenRay] 🇺🇸US-2474'
-  - '[OpenRay] 🇺🇸US-2137'
-  - '[OpenRay] 🇺🇸US-2679'
-  - '[OpenRay] 🇺🇸US-2668'
-  - '[OpenRay] 🇺🇸US-895'
-  - '[OpenRay] 🇺🇸US-1962'
-  - '[OpenRay] 🇺🇸US-1000'
-  - '[OpenRay] 🇨🇦CA-12'
-  - '[OpenRay] 🇺🇸US-2503'
-  - '[OpenRay] 🇬🇧GB-683'
-  - '[OpenRay] 🇬🇧GB-693'
-  - '[OpenRay] 🇺🇸US-1465'
-  - '[OpenRay] 🇺🇸US-1417'
+  - '[OpenRay] 🌐XX-1800'
+  - '[OpenRay] 🌐XX-1940'
+  - '[OpenRay] 🌐XX-368'
+  - '[OpenRay] 🌐XX-160'
+  - '[OpenRay] 🌐XX-442'
+  - '[OpenRay] 🌐XX-97'
+  - '[OpenRay] 🌐XX-162'
+  - 🇺🇸 United States, Marietta | [BL]
+  - '[OpenRay] 🌐XX-1282'
+  - '[OpenRay] 🌐XX-603'
+  - '[OpenRay] 🌐XX-984'
+  - 🇩🇪DE_5|1.2MB/s
+  - '[OpenRay] 🌐XX-1407'
+  - '[OpenRay] 🌐XX-247'
+  - 🌐سرور-11
+  - '🇸🇬 新加坡 | SGP #1'
+  - 🇺🇸 United States | 🌐 | [BL]-8
+  - '[OpenRay] 🌐XX-1211'
+  - '[OpenRay] 🌐XX-11'
+  - '[OpenRay] 🌐XX-1643'
+  - '[OpenRay] 🌐XX-1111'
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - 🇫🇷 法国 | FRA 3
   - '[OpenRay] 🇨🇦CA-8'
-  - '[OpenRay] 🇺🇸US-2351'
-  - '[OpenRay] 🇺🇸US-339'
-  - '[OpenRay] 🇬🇧GB-397'
-  - '[OpenRay] 🇺🇸US-364'
-  - '[OpenRay] 🇬🇧GB-772'
-  - '[OpenRay] 🇭🇰HK-25'
-  - '[OpenRay] 🇭🇰HK-110'
-  - '[OpenRay] 🇺🇸US-995'
-  - '[OpenRay] 🇭🇰HK-3'
-  - '[OpenRay] 🇮🇱IL-81'
-  - '[OpenRay] 🇬🇧GB-326'
+  - '[OpenRay] 🇺🇸US-2305'
+  - '[OpenRay] 🇺🇸US-978'
+  - '[OpenRay] 🇺🇸US-2450'
+  - '[OpenRay] 🇺🇸US-1436'
+  - '[OpenRay] 🇺🇸US-1389'
+  - '[OpenRay] 🇺🇸US-351'
+  - '[OpenRay] 🇺🇸US-326'
+  - '[OpenRay] 🇺🇸US-2610'
+  - '[OpenRay] 🇺🇸US-2424'
+  - '[OpenRay] 🇺🇸US-875'
+  - '[OpenRay] 🇬🇧GB-765'
+  - '[OpenRay] 🇺🇸US-2621'
+  - '[OpenRay] 🇺🇸US-1922'
+  - '[OpenRay] 🇺🇸US-2092'
+  - '[OpenRay] 🇨🇦CA-12'
+  - '[OpenRay] 🇬🇧GB-324'
   - '[OpenRay] 🇨🇭CH-121'
-  - '[OpenRay] 🇬🇧GB-831'
-  - '[OpenRay] 🇺🇸US-2084'
-  - '[OpenRay] 🇩🇪DE-58'
-  - '[OpenRay] 🇩🇪DE-208'
-  - 🌐سرور-5
+  - '[OpenRay] 🇮🇱IL-75'
+  - '[OpenRay] 🇦🇪AE-37'
+  - 🌐سرور-7
+  - '[OpenRay] 🇬🇧GB-823'
+  - '[OpenRay] 🇮🇹IT-25'
+  - '[OpenRay] 🇬🇧GB-470'
+  - '[OpenRay] 🇸🇪SE-64'
   - '[OpenRay] 🇳🇱NL-9'
-  - '[OpenRay] 🇺🇸US-658'
+  - '[OpenRay] 🇺🇸US-680'
+  - '[OpenRay] 🇬🇧GB-480'
+  - '[OpenRay] 🇳🇱NL-306'
+  - '[OpenRay] 🇺🇸US-973'
+  - '[OpenRay] 🇩🇪DE-202'
+  - '[OpenRay] 🇺🇸US-2669'
   - '[OpenRay] 🇳🇱NL-51'
-  - '[OpenRay] 🇪🇸ES-41'
-  - '[OpenRay] 🇬🇧GB-485'
+  - '[OpenRay] 🇺🇸US-977'
+  - '[OpenRay] 🇺🇸US-264'
+  - '[OpenRay] 🇩🇪DE-54'
+  - '[OpenRay] 🇺🇸US-640'
+  - '[OpenRay] 🇺🇸US-297'
+  - '[OpenRay] 🇺🇸US-714'
+  - '[OpenRay] 🇺🇸US-429'
+  - '[OpenRay] 🇩🇪DE-117'
+  - '[OpenRay] 🇪🇸ES-40'
+  - '[OpenRay] 🇩🇪DE-23'
+  - '[OpenRay] 🇺🇦UA-51'
+  - '[OpenRay] 🇳🇱NL-88'
   - '@iran_v2ray1'
-  - '[OpenRay] 🇺🇸US-276'
-  - '[OpenRay] 🇩🇪DE-121'
-  - '[OpenRay] 🇩🇪DE-24'
-  - '[OpenRay] 🇬🇧GB-475'
-  - '[OpenRay] 🇺🇸US-2727'
-  - '[OpenRay] 🇮🇹IT-26'
-  - '[OpenRay] 🇺🇸US-699'
-  - '[OpenRay] 🇺🇸US-442'
-  - '[OpenRay] 🇩🇪DE-401'
-  - '[OpenRay] 🇦🇪AE-84'
-  - '[OpenRay] 🇪🇸ES-15'
-  - '[OpenRay] 🇧🇷BR-114'
-  - '[OpenRay] 🇬🇧GB-840'
-  - '[OpenRay] 🇳🇱NL-91'
-  - '[OpenRay] 🇬🇧GB-600'
-  - '[OpenRay] 🇳🇱NL-66'
+  - '[OpenRay] 🇬🇧GB-593'
+  - '[OpenRay] 🇬🇧GB-683'
+  - '[OpenRay] 🇩🇪DE-160'
+  - '[OpenRay] 🇬🇧GB-832'
+  - '[OpenRay] 🇺🇸US-1090'
+  - '[OpenRay] 🇺🇸US-2043'
+  - '[OpenRay] 🇬🇧GB-604'
+  - '[OpenRay] 🇬🇧GB-837'
+  - '[OpenRay] 🇬🇧GB-481'
+  - 🌐سرور-8
+  - '[OpenRay] 🇪🇸ES-14'
+  - '[OpenRay] 🇮🇱IL-4'
+  - '[OpenRay] 🇮🇹IT-6'
+  - '[OpenRay] 🇺🇸US-623'
+  - '[OpenRay] 🇺🇸US-678'
+  - '[OpenRay] 🇬🇧GB-263'
+  - '[OpenRay] 🇭🇰HK-123'
+  - '[OpenRay] 🇮🇹IT-44'
+  - '[OpenRay] 🇧🇷BR-119'
+  - '[OpenRay] 🇮🇹IT-27'
+  - '[OpenRay] 🇮🇱IL-34'
+  - '@ICV2RAY'
+  - '[OpenRay] 🇺🇸US-1050'
+  - '[OpenRay] 🇺🇸US-1370'
+  - '[OpenRay] 🇧🇷BR-105'
+  - '[OpenRay] 🇷🇴RO-10'
+  - '[OpenRay] 🇭🇰HK-119'
+  - '[OpenRay] 🇨🇭CH-56'
+  - '[OpenRay] 🌐XX-1389'
+  - '[OpenRay] 🇺🇸US-1008'
+  - '[OpenRay] 🇺🇸US-238'
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU 5
+  - '[OpenRay] 🇺🇸US-492'
+  - '[OpenRay] 🇮🇱IL-44'
+  - '[OpenRay] 🇬🇧GB-259'
+  - '[OpenRay] 🇺🇸US-1818'
+  - '[OpenRay] 🇧🇷BR-34'
+  - '[OpenRay] 🇹🇷TR-10'
+  - '[OpenRay] 🇻🇪VE-3'
+  - '[OpenRay] 🇺🇦UA-33'
+  - '[OpenRay] 🇻🇪VE-12'
+  - '[OpenRay] 🇩🇪DE-217'
+  - '[OpenRay] 🇸🇦SA-3'
+  - '[OpenRay] 🇬🇧GB-879'
+  - '[OpenRay] 🇲🇩MD-2'
+  - vless-45.86.61.133
+  - '[OpenRay] 🇩🇪DE-5'
+  - '[OpenRay] 🇧🇷BR-127'
+  - '[OpenRay] 🇬🇧GB-147'
+  - '[OpenRay] 🇧🇬BG-2'
+  - '[OpenRay] 🇮🇱IL-40'
+  - '[OpenRay] 🇭🇰HK-100'
+  - '[OpenRay] 🇭🇰HK-20'
+  - '[OpenRay] 🇬🇧GB-393'
+  - '[OpenRay] 🇮🇹IT-7'
+  - '[OpenRay] 🇯🇵JP-42'
+  - '[OpenRay] 🇮🇱IL-7'
+  - '[OpenRay] 🇮🇳IN-77'
+  - '[OpenRay] 🇫🇮FI-33'
+  - '[OpenRay] 🇹🇷TR-9'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: HK-POOL
   type: url-test
   proxies:
-  - '[OpenRay] 🇭🇰HK-25'
-  - '[OpenRay] 🇭🇰HK-110'
-  - '[OpenRay] 🇭🇰HK-3'
+  - '[OpenRay] 🇭🇰HK-123'
+  - '[OpenRay] 🇭🇰HK-119'
+  - '[OpenRay] 🇭🇰HK-100'
+  - '[OpenRay] 🇭🇰HK-20'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: JP-POOL
   type: url-test
   proxies:
-  - '[OpenRay] 🌐XX-195'
-  - 美国4|@ripaojiedian
-  - US【高速节点：https://vip.a3f.xyz】2
-  - '[OpenRay] 🇬🇧GB-344'
-  - 🌐سرور-3
+  - '[OpenRay] 🇯🇵JP-42'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: SG-POOL
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇸🇬 新加坡 | SGP
+  - '🇸🇬 新加坡 | SGP #1'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: US-POOL
@@ -2876,6 +2822,7 @@ proxy-groups:
   proxies:
   - 美国4|@ripaojiedian
   - US【高速节点：https://vip.a3f.xyz】2
+  - 美国5|@ripaojiedian
   - 🇺🇸 United States | 🌐 | [BL]
   - 🇺🇸 United States | 🌐 | [BL]-2
   - 🇺🇸 United States | 🌐 | [BL]-3
@@ -2883,126 +2830,80 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL]-5
   - 🇺🇸 United States | 🌐 | [BL]-6
   - 🇺🇸 United States | 🌐 | [BL]-7
-  - 🇺🇸 United States | 🌐 | [BL]-8
-  - 🇺🇸 United States | 🌐 | [BL]-9
-  - 🇺🇸 United States | 🌐 | [BL]-10
-  - 🇺🇸 United States | 🌐 | [BL]-11
-  - 🇺🇸 United States | 🌐 | [BL]-12
-  - 🇺🇸 United States | 🌐 | [BL]-13
-  - 🇺🇸 United States | 🌐 | [BL]-14
-  - 🇺🇸 United States | 🌐 | [BL]-15
-  - 🇺🇸 United States | 🌐 | [BL]-16
-  - 🇺🇸 United States | 🌐 | [BL]-17
-  - 🇺🇸 United States | 🌐 | [BL]-18
-  - 🇺🇸 United States | 🌐 | [BL]-19
-  - 🇺🇸 United States | 🌐 | [BL]-20
-  - 🇺🇸 United States | 🌐 | [BL]-21
-  - 🇺🇸 United States | 🌐 | [BL]-22
-  - 🇺🇸 United States | 🌐 | [BL]-23
-  - 🇺🇸 United States | 🌐 | [BL]-24
-  - 🇺🇸 United States | 🌐 | [BL]-25
-  - 🇺🇸 United States | 🌐 | [BL]-26
-  - 🇺🇸 United States | 🌐 | [BL]-27
-  - 🇺🇸 United States | 🌐 | [BL]-28
-  - 🇺🇸 United States | 🌐 | [BL]-29
-  - 🇺🇸 United States | 🌐 | [BL]-30
-  - 🇺🇸 United States | 🌐 | [BL]-31
-  - 🇺🇸 United States | 🌐 | [BL]-32
-  - 🇺🇸 United States | 🌐 | [BL]-33
-  - 🇺🇸 United States | 🌐 | [BL]-34
-  - 🇺🇸 United States | 🌐 | [BL]-35
-  - 🇺🇸 United States | 🌐 | [BL]-36
-  - 🇺🇸 United States | 🌐 | [BL]-37
-  - 🇺🇸 United States | 🌐 | [BL]-38
-  - 🇺🇸 United States | 🌐 | [BL]-39
-  - 🇺🇸 United States | 🌐 | [BL]-40
-  - 🇺🇸 United States | 🌐 | [BL]-41
-  - 🇺🇸 United States | 🌐 | [BL]-42
-  - 🇺🇸 United States | 🌐 | [BL]-43
-  - 🇺🇸 United States | 🌐 | [BL]-44
-  - 🇺🇸 United States | 🌐 | [BL]-45
-  - 🇺🇸 United States | 🌐 | [BL]-46
-  - 🇺🇸 United States | 🌐 | [BL]-47
-  - 🇺🇸 United States | 🌐 | [BL]-48
-  - 🇺🇸 United States | 🌐 | [BL]-49
-  - 🇺🇸 United States | 🌐 | [BL]-50
-  - 🇺🇸 United States | 🌐 | [BL]-51
-  - 🇺🇸 United States | 🌐 | [BL]-52
-  - 🇺🇸 United States | 🌐 | [BL]-53
-  - 🇺🇸 United States | 🌐 | [BL]-54
-  - 🇺🇸 United States | 🌐 | [BL]-55
-  - 🇺🇸 United States | 🌐 | [BL]-56
-  - 🇺🇸 United States | 🌐 | [BL]-57
-  - 🇺🇸 United States | 🌐 | [BL]-58
-  - 🇺🇸 United States | 🌐 | [BL]-59
-  - 🇺🇸 United States | 🌐 | [BL]-60
-  - 🇺🇸 United States | 🌐 | [BL]-61
-  - 🇺🇸 United States | 🌐 | [BL]-62
-  - 🇺🇸 United States | 🌐 | [BL]-63
-  - 🇺🇸 United States | 🌐 | [BL]-64
-  - 🇺🇸 United States | 🌐 | [BL]-65
-  - 🇺🇸 United States | 🌐 | [BL]-66
-  - 🇺🇸 United States | 🌐 | [BL]-67
-  - 🇺🇸 United States | 🌐 | [BL]-68
-  - 🇺🇸 United States | 🌐 | [BL]-69
   - 🇺🇸 United States, Chicago | 🌐 | [BL]
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]-5
-  - 🇺🇸 United States, Chicago | 🌐 | [BL]-6
-  - '[OpenRay] 🇺🇸US-2474'
-  - '[OpenRay] 🇺🇸US-2137'
-  - '[OpenRay] 🇺🇸US-2679'
-  - '[OpenRay] 🇺🇸US-2668'
-  - '[OpenRay] 🇺🇸US-895'
-  - '[OpenRay] 🇺🇸US-1962'
-  - '[OpenRay] 🇺🇸US-1000'
-  - '[OpenRay] 🇺🇸US-2503'
-  - '[OpenRay] 🇺🇸US-1465'
-  - '[OpenRay] 🇺🇸US-1417'
-  - '[OpenRay] 🇺🇸US-2351'
-  - '[OpenRay] 🇺🇸US-339'
-  - '[OpenRay] 🇺🇸US-364'
-  - '[OpenRay] 🇺🇸US-995'
-  - '[OpenRay] 🇺🇸US-2084'
-  - '[OpenRay] 🇺🇸US-658'
-  - '[OpenRay] 🇺🇸US-276'
-  - '[OpenRay] 🇺🇸US-2727'
-  - '[OpenRay] 🇺🇸US-699'
-  - '[OpenRay] 🇺🇸US-442'
+  - 🇺🇸 United States, Chicago | 🌐 | [BL]-2
+  - 🇺🇸 United States, Chicago | [BL]
+  - 🇺🇸 United States, Chicago | [BL]-2
+  - 🇺🇸 United States, Chicago | [BL]-3
+  - 🇺🇸 United States, Marietta | [BL]
+  - 🇺🇸 United States | 🌐 | [BL]-8
+  - '[OpenRay] 🇺🇸US-2305'
+  - '[OpenRay] 🇺🇸US-978'
+  - '[OpenRay] 🇺🇸US-2450'
+  - '[OpenRay] 🇺🇸US-1436'
+  - '[OpenRay] 🇺🇸US-1389'
+  - '[OpenRay] 🇺🇸US-351'
+  - '[OpenRay] 🇺🇸US-326'
+  - '[OpenRay] 🇺🇸US-2610'
+  - '[OpenRay] 🇺🇸US-2424'
+  - '[OpenRay] 🇺🇸US-875'
+  - '[OpenRay] 🇺🇸US-2621'
+  - '[OpenRay] 🇺🇸US-1922'
+  - '[OpenRay] 🇺🇸US-2092'
+  - '[OpenRay] 🇺🇸US-680'
+  - '[OpenRay] 🇺🇸US-973'
+  - '[OpenRay] 🇺🇸US-2669'
+  - '[OpenRay] 🇺🇸US-977'
+  - '[OpenRay] 🇺🇸US-264'
+  - '[OpenRay] 🇺🇸US-640'
+  - '[OpenRay] 🇺🇸US-297'
+  - '[OpenRay] 🇺🇸US-714'
+  - '[OpenRay] 🇺🇸US-429'
+  - '[OpenRay] 🇺🇸US-1090'
+  - '[OpenRay] 🇺🇸US-2043'
+  - '[OpenRay] 🇺🇸US-623'
+  - '[OpenRay] 🇺🇸US-678'
+  - '[OpenRay] 🇺🇸US-1050'
+  - '[OpenRay] 🇺🇸US-1370'
+  - '[OpenRay] 🇺🇸US-1008'
+  - '[OpenRay] 🇺🇸US-238'
+  - '[OpenRay] 🇺🇸US-492'
+  - '[OpenRay] 🇺🇸US-1818'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: AI-POOL
   type: url-test
   proxies:
-  - '[OpenRay] 🇺🇸US-2474'
-  - trojan-blog.findlocaljobnetworkandbuildcommunityconnections.com
-  - '[OpenRay] 🇺🇸US-2137'
-  - '[OpenRay] 🇺🇸US-2679'
-  - '[OpenRay] 🇺🇸US-2668'
-  - '[OpenRay] 🇺🇸US-895'
-  - '[OpenRay] 🌐XX-1919'
-  - '[OpenRay] 🇺🇸US-1962'
-  - '[OpenRay] 🇺🇸US-1000'
-  - '[OpenRay] 🇨🇦CA-12'
-  - '[OpenRay] 🇺🇸US-2503'
-  - '[OpenRay] 🇬🇧GB-683'
-  - '[OpenRay] 🇬🇧GB-693'
+  - '[OpenRay] 🌐XX-1116'
+  - '[OpenRay] 🇨🇦CA-8'
+  - '[OpenRay] 🇺🇸US-2305'
+  - '[OpenRay] 🇺🇸US-978'
+  - '[OpenRay] 🇺🇸US-2450'
+  - '[OpenRay] 🇺🇸US-1436'
+  - '[OpenRay] 🌐XX-783'
+  - '[OpenRay] 🇺🇸US-1389'
+  - '[OpenRay] 🌐XX-1438'
   - 🇺🇸 United States | 🌐 | [BL]
   - 🇺🇸 United States | 🌐 | [BL]-2
   - 🇺🇸 United States | 🌐 | [BL]-3
   - 🇺🇸 United States | 🌐 | [BL]-4
   - 🇺🇸 United States | 🌐 | [BL]-5
-  - '[OpenRay] 🇺🇸US-1465'
-  - '[OpenRay] 🇺🇸US-1417'
-  - '[OpenRay] 🇨🇦CA-8'
   - 🇺🇸 United States | 🌐 | [BL]-6
-  - '[OpenRay] 🇺🇸US-2351'
+  - '[OpenRay] 🇺🇸US-351'
   - 🇺🇸 United States | 🌐 | [BL]-7
-  - 🇺🇸 United States | 🌐 | [BL]-8
-  - 🇺🇸 United States | 🌐 | [BL]-9
-  - 🇺🇸 United States | 🌐 | [BL]-10
-  - 🇺🇸 United States | 🌐 | [BL]-11
-  - 🇺🇸 United States | 🌐 | [BL]-12
-  - 🇺🇸 United States | 🌐 | [BL]-13
+  - '[OpenRay] 🇺🇸US-326'
+  - '[OpenRay] 🇺🇸US-2610'
+  - 🇺🇸 United States, Marietta | [BL]
+  - '[OpenRay] 🇺🇸US-2424'
+  - trojan-blog.findlocaljobnetworkandbuildcommunityconnections.com
+  - '[OpenRay] 🇺🇸US-875'
+  - '[OpenRay] 🇬🇧GB-765'
+  - '[OpenRay] 🇺🇸US-2621'
+  - '[OpenRay] 🇺🇸US-1922'
+  - '[OpenRay] 🇬🇧GB-342'
+  - '[OpenRay] 🇺🇸US-2092'
+  - 🌐سرور-5
+  - '[OpenRay] 🇨🇦CA-12'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: FALLBACK
